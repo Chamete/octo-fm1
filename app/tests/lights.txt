@@ -1,0 +1,68 @@
+# The black keys follow their tracks: how strong each sounds is how bright it gets (0..64; at rest 0 is the glow, 12 the one chosen)
+wait 900
+press GLO
+tapkey b7
+release GLO
+wait 30
+expect light1 0
+expect light8 12
+leds
+# a kick struck softly, normally and hard, by MIDI: brighter each time, and it dies away
+midi 90 3C 28
+wait 15
+expect light1 >14
+expect light1 <24
+wait 500
+expect light1 0
+midi 90 3C 64
+wait 15
+expect light1 >44
+expect light1 <56
+leds
+wait 120
+expect light1 <44
+wait 600
+expect light1 0
+midi 90 3C 7F
+wait 15
+expect light1 >60
+expect light2 0
+expect light3 0
+wait 800
+# a held bass falls more slowly than a drum
+midi 94 30 64
+wait 300
+expect light5 >8
+wait 300
+expect light5 >2
+midi 84 30 00
+wait 1500
+expect light5 0
+# the volume counts, and a muted track stays at rest
+tap GLO
+wait 30
+press GLO
+tapkey b0
+release GLO
+wait 30
+turn K1 -70
+wait 200
+tap SEQ
+wait 200
+midi 90 3C 7F
+wait 15
+expect light1 <34
+expect light1 >12
+wait 800
+expect light1 12
+press SEL
+wait 60
+tapkey b0
+wait 60
+release SEL
+wait 300
+expect mute1 1
+midi 90 3C 7F
+wait 15
+expect light1 12
+wait 500

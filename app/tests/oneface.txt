@@ -1,0 +1,187 @@
+# One look for every page: dark, or a poster of the chosen track's colour (LOOK)
+wait 900
+tap HOME
+wait 40
+tapkey w1
+wait 40
+tap SEQ
+wait 40
+tapkey w1
+wait 40
+tap HOME
+wait 40
+tapkey w2
+wait 40
+tap SEQ
+wait 40
+tapkey w2
+wait 40
+tap HOME
+wait 40
+tapkey w3
+wait 40
+tap SEQ
+wait 40
+tapkey w3
+wait 40
+tap HOME
+wait 40
+tap HOME
+wait 40
+tapkey w1
+wait 40
+tapkey w2
+wait 40
+tap SEQ
+wait 40
+tap HOME
+wait 60
+expect poster 0
+shot k-clips.png
+tap HOME
+wait 60
+expect poster 0
+shot k-song.png
+tap GLO
+wait 60
+expect poster 0
+shot k-mix.png
+tap GLO
+wait 60
+expect poster 0
+shot k-tempo.png
+tap FX
+wait 60
+expect poster 0
+shot k-fx.png
+tap FX
+wait 60
+expect poster 0
+shot k-space.png
+tap FX
+wait 60
+expect poster 0
+shot k-master.png
+tap FX
+wait 60
+expect poster 0
+shot k-side.png
+tap FX
+wait 60
+expect poster 0
+shot k-how.png
+tap EDIT
+wait 60
+expect poster 0
+shot k-sound.png
+tap LFO
+wait 60
+expect poster 0
+shot k-lfo.png
+tap SEQ
+wait 60
+expect poster 0
+shot k-steps.png
+press SEL
+wait 400
+expect poster 0
+shot k-names.png
+release SEL
+wait 40
+press SAVE
+wait 700
+release SAVE
+wait 60
+expect poster 0
+shot k-menu.png
+tap HOME
+wait 40
+tap PLAY
+wait 300
+tapkey w0
+wait 60
+shot k-next.png
+tap PLAY
+wait 60
+tap SEQ
+wait 60
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 1000
+expect set3 1
+shot p-set.png
+tap SEQ
+wait 40
+tap HOME
+wait 60
+expect poster 1
+shot p-clips.png
+tap HOME
+wait 60
+expect poster 1
+shot p-song.png
+tap GLO
+wait 60
+expect poster 1
+shot p-mix.png
+tap GLO
+wait 60
+expect poster 1
+shot p-tempo.png
+tap FX
+wait 60
+expect poster 1
+shot p-fx.png
+tap FX
+wait 60
+expect poster 1
+shot p-space.png
+tap FX
+wait 60
+expect poster 1
+shot p-master.png
+tap FX
+wait 60
+expect poster 1
+shot p-side.png
+tap FX
+wait 60
+expect poster 1
+shot p-how.png
+tap EDIT
+wait 60
+expect poster 1
+shot p-sound.png
+tap LFO
+wait 60
+expect poster 1
+shot p-lfo.png
+tap SEQ
+wait 60
+expect poster 1
+shot p-steps.png
+press SEL
+wait 400
+expect poster 1
+shot p-names.png
+release SEL
+wait 40
+press SAVE
+wait 700
+release SAVE
+wait 60
+expect poster 1
+shot p-menu.png
+tap HOME
+wait 40
+tap PLAY
+wait 300
+tapkey w3
+wait 60
+shot p-next.png
+tap PLAY
+wait 60
+tap SEQ
+wait 60

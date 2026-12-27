@@ -1,0 +1,307 @@
+# SETTINGS: GLO held with nothing else done. It keeps itself, in silence only, and takes no gesture from GLO
+wait 900
+tapkey w0
+wait 30
+expect screen 0
+expect set0 8
+expect set1 2
+expect set2 1
+# a tap is the mixer, then the tempo, then the mixer
+tap GLO
+wait 60
+expect screen 2
+tap GLO
+wait 60
+expect screen 3
+tap GLO
+wait 60
+expect screen 2
+tap SEQ
+wait 60
+# held: first the hint, then the menu, and it stays
+press GLO
+wait 300
+expect screen 2
+shot 1-hint.png
+wait 700
+expect screen 4
+expect setpage 0
+release GLO
+wait 60
+expect screen 4
+expect setpage 0
+shot 2-screen.png
+turn K1 -8 20
+wait 30
+expect set0 0
+turn K1 1
+wait 30
+expect set0 1
+turn K1 1
+wait 20
+turn K1 1
+wait 20
+turn K1 1
+wait 1000
+expect set0 4
+shot 3-blue.png
+turn K3 -1
+wait 30
+expect set2 0
+turn K2 -1
+wait 30
+expect set1 1
+# LOOK
+turn K4 1
+wait 30
+expect set3 1
+turn K4 -1
+wait 30
+expect set3 0
+shot 3-popup.png
+# the white keys do nothing there
+tapkey w4
+wait 40
+expect trig1.5 0
+expect screen 4
+# GLO again, OCT and SELECT: its pages
+tap GLO
+wait 60
+expect setpage 1
+shot 4-play.png
+turn K1 1
+wait 30
+expect set4 1
+shot 4-click.png
+turn K1 -1
+wait 30
+tap OCT+
+wait 60
+expect setpage 2
+shot 5-midi.png
+turn K1 1
+wait 60
+shot 5-midi-select.png
+turn K1 -1
+wait 30
+turn SELECT 1
+wait 60
+expect setpage 3
+shot 6-info.png
+tap OCT+
+wait 60
+expect setpage 0
+expect track 1
+# a key with GLO still down picks its track, and goes back to where it all began
+tap SEQ
+wait 60
+press GLO
+wait 1100
+expect screen 4
+tapkey b1
+wait 60
+expect track 2
+expect mute2 0
+expect screen 2
+release GLO
+wait 60
+expect screen 0
+press GLO
+wait 200
+tapkey b0
+wait 1200
+expect screen 2
+expect track 1
+release GLO
+wait 60
+expect screen 0
+# a level moved, PLAY or REC: no menu
+press GLO
+wait 200
+turn K1 -5
+wait 1200
+expect screen 2
+release GLO
+wait 60
+expect screen 2
+tap SEQ
+wait 60
+press GLO
+wait 200
+tap PLAY
+wait 1200
+expect screen 2
+expect playing 1
+release GLO
+wait 60
+expect screen 0
+# kept already, once; and nothing is written while it plays
+expect setseq 1
+press GLO
+wait 1000
+release GLO
+wait 40
+turn K1 1
+wait 3000
+expect set0 5
+expect setseq 1
+tap PLAY
+wait 4000
+expect setseq 2
+reboot
+wait 900
+expect set0 5
+expect set1 1
+expect set2 0
+expect trig1.5 0
+# with POPUP off the value moves in its place alone; a warning is still said
+press GLO
+wait 1000
+release GLO
+wait 40
+turn K2 -1
+wait 40
+tap SEQ
+wait 1000
+turn K1 3
+wait 40
+expect overlay 0
+shot 7-nopopup.png
+key w9 down
+wait 30
+turn K4 1
+wait 30
+turn K4 1
+wait 30
+turn ALGO 1
+wait 40
+expect overlay 1
+key w9 up
+wait 1000
+# SEL held: the tracks by name, and a key mutes there; a quick one shows them at once, and picks nothing
+press SEL
+wait 400
+expect names 1
+shot 8-names.png
+tapkey b4
+tapkey w1
+wait 40
+expect mute5 1
+expect mute2 1
+expect track 1
+shot 8-names5.png
+release SEL
+wait 60
+expect names 0
+press SEL
+wait 40
+expect names 0
+tapkey b4
+wait 20
+expect names 1
+expect mute5 0
+tapkey w1
+release SEL
+wait 60
+expect names 0
+expect mute2 0
+press GLO
+tapkey b4
+release GLO
+wait 60
+expect track 5
+# in KEYS, OCT is the octave also with FX open
+tap SEQ
+wait 40
+expect steps 0
+tap FX
+wait 40
+tap OCT+
+wait 40
+expect fxpage 0
+expect overlay 1
+tap OCT-
+wait 40
+tap SEQ
+wait 40
+tap SEQ
+wait 40
+expect steps 1
+# each track its colour
+press GLO
+wait 1000
+release GLO
+wait 40
+turn K1 1
+wait 20
+turn K1 1
+wait 20
+turn K1 1
+wait 20
+expect set0 8
+shot 10-tracks.png
+tap GLO
+wait 40
+tap GLO
+wait 40
+expect setpage 2
+# SELECT: every channel plays the chosen track, and its end finds it
+turn K1 1
+wait 30
+expect set8 2
+midi 9f 40 64
+wait 100
+expect voices 1
+press GLO
+tapkey b5
+release GLO
+wait 60
+midi 8f 40 00
+wait 4000
+expect voices 0
+# IN or CHAN moved with a note held: its end still finds it. Track 7 (FM) holds; and with the arpeggiator
+turn K1 -1
+wait 30
+expect set8 1
+midi 95 40 64
+wait 300
+turn K2 1
+wait 30
+expect set9 1
+expect voices 1
+midi 85 40 00
+wait 4000
+expect voices 0
+turn K2 -1
+wait 30
+midi 95 40 64
+wait 300
+turn K1 1
+wait 30
+expect set8 2
+expect voices 1
+midi 85 40 00
+wait 4000
+expect voices 0
+turn K1 -1
+wait 30
+tap ARP
+wait 40
+turn K2 1
+wait 40
+press GLO
+wait 1000
+release GLO
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 40
+midi 95 40 64
+wait 500
+turn K2 1
+wait 1000
+expect voices 1
+midi 85 40 00
+wait 4000
+expect voices 0

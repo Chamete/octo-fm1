@@ -1,0 +1,482 @@
+# The song: clips one after another. 120 BPM: a bar is 2 s.
+wait 900
+tap HOME
+wait 40
+tap HOME
+wait 40
+expect screen 7
+expect parts 0
+shot 1-empty.png
+# nothing to play: PLAY loops the clip as ever
+tap PLAY
+wait 100
+expect playing 1
+expect song 0
+tap PLAY
+wait 100
+tapkey w0
+wait 40
+expect parts 0
+shot 2-free.png
+tap SEQ
+wait 40
+tapkey w0
+wait 40
+tap HOME
+wait 40
+tapkey w1
+wait 40
+tap SEQ
+wait 40
+tapkey w1
+wait 40
+tap HOME
+wait 40
+tapkey w2
+wait 40
+tap SEQ
+wait 40
+tapkey w2
+wait 40
+expect trig1.3 1
+expect clip 3
+tap HOME
+wait 40
+tap HOME
+wait 40
+expect screen 7
+tapkey w0
+wait 40
+tapkey w1
+wait 40
+tapkey w2
+wait 40
+tapkey w0
+wait 40
+expect parts 4
+expect part 4
+expect part1.0 1
+expect part2.0 2
+expect part3.0 3
+expect part4.0 1
+expect part1.1 1
+wait 900
+shot 3-list.png
+# K1 chooses, K3 repeats, K2 changes the clip, only to one in use
+turn K1 -3 10
+wait 70
+expect part 1
+turn K3 1 10
+wait 50
+expect part1.1 2
+turn K1 3 10
+wait 70
+turn K2 1 10
+wait 50
+expect part4.0 2
+turn K2 5 10
+wait 90
+expect part4.0 3
+turn K2 -1 10
+wait 50
+expect part4.0 2
+shot 4-changed.png
+# played from the first: 1 1 2 3 2, then it stops, back at the top
+turn K1 -3 10
+wait 70
+tap PLAY
+wait 500
+expect song 1
+expect clip 1
+expect songpart 1
+wait 2000
+expect clip 1
+expect songpart 1
+shot 5-second-time.png
+wait 2000
+expect clip 2
+expect songpart 2
+expect part 2
+shot 6-next-part.png
+wait 2000
+expect clip 3
+wait 2000
+expect clip 2
+expect playing 1
+wait 2000
+expect playing 0
+expect song 0
+expect part 1
+expect voices 0
+# from the middle, and stopped by hand
+turn K1 2 10
+wait 60
+tap PLAY
+wait 500
+expect clip 3
+expect songpart 3
+tap PLAY
+wait 100
+expect playing 0
+expect song 0
+expect part 3
+# a part added before the one playing, one removed: the music does not jump
+tap PLAY
+wait 500
+expect clip 3
+turn K1 -2 10
+wait 60
+tapkey w1
+wait 40
+expect parts 5
+expect songpart 4
+expect clip 3
+expect part 2
+turn K4 24 10
+wait 280
+expect parts 4
+expect songpart 3
+expect part2.0 2
+expect part3.0 3
+expect part4.0 2
+wait 1200
+expect clip 2
+expect songpart 4
+# the one playing removed: its bar ends
+wait 200
+turn K1 3 10
+wait 70
+expect part 4
+turn K4 24 10
+wait 280
+expect parts 3
+expect playing 1
+wait 2000
+expect playing 0
+# the first one removed while it plays: the next is played whole
+wait 300
+turn K1 -5 10
+wait 90
+tap PLAY
+wait 300
+expect clip 1
+turn K4 24 10
+wait 280
+expect parts 2
+wait 1600
+expect clip 2
+expect song 1
+wait 2000
+expect clip 3
+# a clip launched by hand: the song lets go, the music goes on
+tap HOME
+wait 40
+tapkey w0
+wait 40
+expect song 0
+wait 2100
+expect clip 1
+expect playing 1
+wait 2100
+expect clip 1
+expect playing 1
+tap PLAY
+wait 100
+# saved with the clips, alone, and there after a restart
+tap HOME
+wait 40
+expect screen 7
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 60
+shot 7-saved.png
+expect unsaved 0
+turn K3 3 10
+wait 70
+expect unsaved 1
+tap SAVE
+wait 60
+shot 8-saved-song.png
+reboot
+wait 900
+tap EDIT
+wait 20
+expect parts 2
+expect unsaved 0
+# the longest list, and one too many
+tap SEQ
+wait 40
+tap HOME
+wait 40
+tap HOME
+wait 40
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+tapkey w1
+wait 5
+wait 40
+expect parts 64
+tapkey w1
+wait 40
+expect parts 64
+shot 9-full.png
+wait 1000
+shot 10-full-list.png
+# all removed
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+turn K4 24 2
+wait 60
+expect parts 0
+tap PLAY
+wait 100
+expect song 0
+expect playing 1
+tap PLAY
+wait 100

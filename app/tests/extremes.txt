@@ -1,0 +1,2057 @@
+# made by mkpresets.py
+wait 900
+expect engine 0
+wav 0.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 1
+wav 1.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 2
+wav 2.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 3
+wav 3.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 4
+wav 4.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 5
+wav 5.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 6
+wav 6.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 7
+wav 7.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 8
+wav 8.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 9
+wav 9.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0
+turn ALGO 1
+wait 30
+expect engine 10
+wav 10.wav
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 -300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 300
+wait 10
+spin K3 -300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 -300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap EDIT
+wait 20
+spin K1 300
+wait 10
+spin K2 300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+tap EDIT
+wait 20
+spin K1 -300
+wait 10
+spin K2 -300
+wait 10
+spin K3 300
+wait 10
+spin K4 300
+wait 10
+midi 90 18 7F
+wait 120
+midi 80 18 00
+wait 20
+midi 90 3C 7F
+wait 120
+midi 80 3C 00
+wait 20
+midi 90 6C 7F
+wait 120
+midi 80 6C 00
+wait 20
+wavstop
+expect peak_db_min -30
+expect peak_db_max 0

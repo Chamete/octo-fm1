@@ -1,0 +1,94 @@
+# The octopus: hello, its dances, asleep, and awake again
+splashshot s0.png
+wait 200
+shot s1.png
+wait 200
+shot s2.png
+wait 500
+master 4096
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+press GLO
+tapkey b1
+release GLO
+tapkey w4
+tapkey w12
+press GLO
+tapkey b2
+release GLO
+tapkey w2
+tapkey w6
+tapkey w10
+tapkey w14
+press GLO
+tapkey b4
+release GLO
+tapkey w0
+tapkey w3
+tapkey w7
+tapkey w10
+press GLO
+tapkey b6
+release GLO
+tapkey w0
+tapkey w8
+tap PLAY
+wait 16100
+expect dance 1
+shot 1.png
+wait 9000
+shot 4.png
+wait 11600
+shot t0.png
+wait 240
+shot t1.png
+wait 240
+shot t2.png
+wait 240
+shot t3.png
+wait 240
+shot t4.png
+wait 240
+shot t5.png
+wait 240
+shot t6.png
+wait 240
+shot t7.png
+wait 240
+tap PLAY
+wait 200
+expect dance 0
+# asleep after a minute with no music. A step's key only wakes it; a note's is played as well
+wait 59000
+expect dance 0
+wait 2000
+expect dance 2
+shot 2.png
+tapkey w5
+wait 40
+expect dance 0
+tap SEQ
+wait 61000
+expect dance 2
+key w5 down
+wait 60
+expect dance 0
+expect playing 0
+shot 3.png
+key w5 up
+wait 61000
+expect dance 2
+turn K1 5
+wait 40
+expect dance 0
+wait 61000
+expect dance 2
+tap PLAY
+wait 100
+expect dance 0
+expect playing 1

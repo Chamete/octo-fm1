@@ -1,0 +1,218 @@
+# The name flashes with its track, colours in MIX, CLIPS and SONG, and the octopus of the effects
+wait 900
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+press GLO
+tapkey b1
+release GLO
+tapkey w4
+tapkey w12
+press GLO
+tapkey b3
+release GLO
+tapkey w2
+tapkey w6
+tapkey w10
+press GLO
+tapkey b0
+release GLO
+wait 1200
+expect flash 0
+tap PLAY
+wait 20
+expect flash 1
+shot 01.png
+wait 90
+expect flash 0
+shot 02.png
+wait 220
+expect flash 0
+tap SEQ
+wait 125
+shot 03.png
+tap SEQ
+press SEL
+tapkey w0
+release SEL
+wait 600
+expect flash 0
+press SEL
+tapkey w0
+release SEL
+tap GLO
+wait 300
+shot 04.png
+tap HOME
+key w0 down
+wait 600
+tapkey w1
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w2
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w3
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w4
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w5
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w6
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w7
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w8
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w9
+key w0 up
+wait 40
+key w0 down
+wait 600
+tapkey w10
+key w0 up
+wait 40
+wait 1300
+shot 05.png
+tap HOME
+wait 40
+tapkey w0
+tapkey w1
+tapkey w3
+tapkey w4
+wait 60
+shot 06.png
+press FX
+wait 600
+release FX
+tapkey b0
+key w11 down
+wait 430
+shot 07.png
+key w11 up
+wait 100
+tapkey b1
+key w12 down
+wait 430
+shot 08.png
+key w12 up
+wait 100
+tapkey b2
+key w13 down
+wait 430
+shot 09.png
+key w13 up
+wait 100
+tapkey b3
+key w15 down
+wait 900
+shot 10.png
+key w15 up
+wait 100
+tapkey b4
+key w0 down
+wait 430
+shot 11.png
+key w0 up
+wait 100
+tapkey b5
+key w13 down
+wait 430
+shot 12.png
+key w13 up
+wait 100
+tapkey b6
+key w13 down
+wait 430
+shot 13.png
+key w13 up
+wait 100
+tapkey b7
+key w8 down
+wait 430
+shot 14.png
+key w8 up
+wait 100
+tapkey b8
+key w12 down
+wait 430
+shot 15.png
+key w12 up
+wait 100
+tapkey b9
+key w13 down
+wait 430
+shot 16.png
+key w13 up
+wait 100
+tapkey b10
+key w14 down
+wait 430
+shot 17.png
+key w14 up
+wait 100
+tapkey b4
+key w15 down
+wait 400
+shot 18.png
+key w15 up
+wait 60
+expect punch 0
+shot 19.png
+expect playing 1
+tap PLAY
+# LOOK on COLOR, and on PLAIN: no octopus there, the names stay
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 60
+expect set3 1
+press FX
+wait 600
+release FX
+key w15 down
+wait 300
+shot 20.png
+key w15 up
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 60
+tap HOME
+wait 60
+shot 21.png
+tapkey w0
+tap SEQ
+wait 60
+tap PLAY
+wait 30
+expect flash 0
+tap PLAY

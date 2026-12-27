@@ -1,0 +1,144 @@
+# A step held half a second: K1-K4 become note, down/up, accent/slide and time, as on a 303 sheet.
+wait 900
+tapkey w0
+press GLO
+tapkey b4
+release GLO
+wait 30
+tapkey w0
+key w4 down
+wait 400
+expect steppage 0
+wait 200
+expect steppage 1
+shot 1-page.png
+key w4 up
+wait 100
+# looking alone never deletes a step
+expect trig5.5 1
+expect steppage 0
+key w4 down
+wait 1100
+turn K1 3
+wait 30
+expect note5.5 39
+expect overlay 1
+# heard at once, though stopped
+expect voices 1
+# the middle octave, up, and no further; down
+turn K2 1
+wait 30
+expect note5.5 51
+shot 2-octave.png
+turn K2 1
+wait 30
+expect note5.5 51
+turn K2 -1
+wait 30
+turn K2 -1
+wait 30
+expect note5.5 27
+turn K2 -1
+wait 30
+expect note5.5 27
+turn K2 1
+wait 30
+# left: accent. right: slide, then both
+turn K3 -1
+wait 30
+expect accent5.5 1
+expect slide5.5 0
+shot 3-accent.png
+turn K3 1
+wait 30
+expect accent5.5 0
+expect slide5.5 0
+turn K3 1
+wait 30
+expect accent5.5 0
+expect slide5.5 1
+turn K3 1
+wait 30
+expect accent5.5 1
+expect slide5.5 1
+wait 1000
+shot 4-both-page.png
+# the sheet's last row: note, tie, rest
+turn K4 1
+wait 30
+expect trig5.5 0
+expect tie5.5 1
+shot 5-tie.png
+wait 1000
+shot 6-tie-page.png
+turn K4 1
+wait 30
+expect trig5.5 0
+expect tie5.5 0
+shot 7-rest.png
+turn K4 -1
+wait 20
+turn K4 -1
+wait 30
+expect trig5.5 1
+expect tie5.5 0
+key w4 up
+wait 100
+expect trig5.5 1
+# let go: the knobs are the sound's again
+turn K1 4
+wait 30
+expect p0 38
+expect note5.5 39
+expect note5.5 39
+# a tie stays when its key is let go, and a tap makes it a rest
+key w5 down
+wait 30
+turn K4 1
+wait 30
+key w5 up
+wait 100
+expect tie5.6 1
+key w8 down
+wait 1100
+key w8 up
+# a step set after one in another octave starts in the middle again
+key w9 down
+wait 30
+turn K2 -1
+wait 30
+key w9 up
+wait 30
+tapkey w10
+expect note5.10 27
+expect note5.11 39
+# playing
+tap PLAY
+wait 2500
+expect heard5 >20
+shot 8-playing.png
+tap PLAY
+# saved, and there after a restart
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 30
+reboot
+wait 900
+expect slide5.5 1
+expect accent5.5 1
+expect tie5.6 1
+press GLO
+tapkey b4
+release GLO
+wait 30
+tapkey w5
+expect tie5.6 0
+expect trig5.6 0
+# deleted and set again: a plain step
+tapkey w4
+expect trig5.5 0
+tapkey w4
+expect slide5.5 0
+expect accent5.5 0

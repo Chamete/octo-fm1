@@ -1,0 +1,430 @@
+# What a step's own settings do to the sound (tests/check_wavs.py listens): track 5, steps 1 and 2 edited.
+wait 900
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+wait 1100
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav bplain.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K3 -1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav baccent.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K2 1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav bjump.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+turn K3 1
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K2 1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav bslide.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+wait 2500
+wav bone.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K4 1
+wait 30
+key w1 up
+wait 30
+key w2 down
+wait 30
+turn K4 1
+wait 30
+key w2 up
+wait 30
+key w3 down
+wait 30
+turn K4 1
+wait 30
+key w3 up
+wait 30
+wait 2500
+wav btie.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+wait 1100
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav aplain.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K3 -1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav aaccent.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K2 1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav ajump.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+turn K3 1
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K2 1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav aslide.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+wait 2500
+wav aone.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K4 1
+wait 30
+key w1 up
+wait 30
+key w2 down
+wait 30
+turn K4 1
+wait 30
+key w2 up
+wait 30
+key w3 down
+wait 30
+turn K4 1
+wait 30
+key w3 up
+wait 30
+wait 2500
+wav atie.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+wait 1100
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav kick.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop
+reboot
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 30
+key w0 down
+wait 30
+wait 1100
+wait 30
+key w0 up
+wait 30
+key w1 down
+wait 30
+turn K3 -1
+wait 30
+key w1 up
+wait 30
+wait 2500
+wav kickacc.wav
+tap PLAY
+wait 1000
+tap PLAY
+wait 300
+wavstop

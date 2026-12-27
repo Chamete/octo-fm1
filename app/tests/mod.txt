@@ -1,0 +1,595 @@
+# LFO and ENV: K1 K2 their own, K3 DEPTH, K4 DEST. 120 BPM: 1/4 is 500 ms.
+wait 900
+master 4096
+press GLO
+tapkey b4
+release GLO
+wait 40
+turn ALGO -20 5
+wait 150
+turn ALGO 5 5
+wait 80
+expect engine 5
+turn PRESET 5 5
+wait 80
+expect preset 5
+turn K4 127 2
+wait 294
+wait 900
+tap LFO
+wait 40
+expect screen 8
+expect lfo0 0
+expect lfo2 0
+expect lfo3 8
+shot 1-lfo.png
+# DEPTH 0 changes nothing, whatever else is set
+# (the first note after the previews starts from other oscillator phases: one to throw away)
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wav mod-plain.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+turn K2 3 2
+wait 46
+turn K4 -20 5
+wait 140
+expect lfo1 3
+expect lfo3 12
+wav mod-zero.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# PITCH, square, +-12 semitones
+turn K3 45 2
+wait 130
+expect lfo2 45
+wait 900
+shot 2-pitch.png
+wav mod-pitch.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# VOL
+turn K4 1 2
+wait 42
+expect lfo3 13
+turn K3 18 2
+wait 76
+expect lfo2 63
+wav mod-vol.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# PAN
+turn K4 1 2
+wait 42
+expect lfo3 14
+wav mod-pan.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# FILTER, both ways of DEPTH; a fast turn stops at 0
+turn K4 1 2
+wait 42
+expect lfo3 8
+turn K3 -126 1
+wait 166
+wait 100
+wait 900
+shot 3-negative.png
+turn K3 -10 2
+wait 60
+turn K3 -126 2
+wait 292
+expect lfo2 -63
+wav mod-filter.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# the engine's own: FREQ. Lists are passed over; after the last one the sends
+turn K4 1 2
+wait 42
+expect lfo3 0
+turn K4 20 5
+wait 140
+expect lfo3 11
+turn K4 -2 5
+wait 50
+expect lfo3 7
+wait 900
+shot 4-own.png
+# RATE, SHAPE: their ends
+turn K1 -20 5
+wait 140
+expect lfo0 1
+turn K1 20 5
+wait 140
+expect lfo0 11
+turn K2 9 5
+wait 85
+expect lfo1 4
+wait 900
+shot 5-rand.png
+turn K2 -9 5
+wait 85
+expect lfo1 0
+turn K3 126 2
+wait 292
+turn K3 -126 2
+wait 292
+turn K3 63 2
+wait 166
+wait 50
+# ENV: a swell, from its attack
+tap ENV
+wait 40
+expect screen 9
+expect env2 0
+expect env3 8
+wait 900
+shot 6-env.png
+turn K4 -20 5
+wait 140
+turn K4 1 5
+wait 45
+expect env3 13
+turn K1 64 2
+wait 168
+expect env0 64
+turn K2 127 2
+wait 294
+expect env1 128
+turn K3 63 2
+wait 166
+expect env2 63
+wait 900
+shot 7-swell.png
+wav mod-swell.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+# ENV on PITCH: a fall of two octaves
+turn K1 -127 2
+wait 294
+turn K2 -90 2
+wait 220
+turn K4 -1 5
+wait 45
+expect env3 12
+wav mod-fall.wav
+wait 20
+midi 94 2d 64
+wait 1500
+midi 84 2d 00
+wait 1200
+wavstop
+wait 30
+turn K3 -126 2
+wait 292
+turn K3 -126 2
+wait 292
+turn K3 30 2
+wait 100
+wait 40
+# a step held: LFO and ENV are the track's, nothing happens; keys take to the steps
+tap SEQ
+wait 40
+key w0 down
+wait 40
+tap LFO
+wait 40
+expect screen 0
+key w0 up
+wait 40
+tap LFO
+wait 40
+tapkey w0
+wait 40
+expect screen 0
+expect trig5.1 0
+# in time with the steps: kicks on every step, VOL SQR 1/4: two heard, two not, from PLAY on
+press GLO
+tapkey b0
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w1
+wait 20
+tapkey w2
+wait 20
+tapkey w3
+wait 20
+tapkey w4
+wait 20
+tapkey w5
+wait 20
+tapkey w6
+wait 20
+tapkey w7
+wait 20
+tapkey w8
+wait 20
+tapkey w9
+wait 20
+tapkey w10
+wait 20
+tapkey w11
+wait 20
+tapkey w12
+wait 20
+tapkey w13
+wait 20
+tapkey w14
+wait 20
+tapkey w15
+wait 20
+tap LFO
+wait 40
+expect lfo2 0
+turn K2 3 5
+wait 55
+turn K4 -20 5
+wait 140
+turn K4 1 5
+wait 45
+turn K3 63 2
+wait 166
+wait 700
+wav mod-sync.wav
+tap PLAY
+wait 4100
+tap PLAY
+wait 900
+wavstop
+wait 30
+# another engine: a DEST it has not got is FILTER, and comes back
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+expect lfo3 5
+turn ALGO 2 5
+wait 60
+expect engine 2
+expect lfo3 8
+turn ALGO -2 5
+wait 60
+expect engine 0
+expect lfo3 5
+# saved and back
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 60
+reboot
+wait 900
+expect lfo2 63
+expect lfo1 3
+expect lfo3 5
+expect unsaved 0
+# every track, both at most, onto its pitch and its last parameter
+tap EDIT
+wait 40
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b0
+release GLO
+wait 40
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b1
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b2
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b3
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b4
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b5
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b6
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+tap EDIT
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b7
+release GLO
+wait 40
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+tap LFO
+wait 40
+turn K1 20 5
+wait 140
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 -20 5
+wait 140
+tap ENV
+wait 40
+turn K3 126 2
+wait 292
+turn K3 126 2
+wait 292
+turn K4 20 5
+wait 140
+turn K4 -2 5
+wait 50
+wav mod-most.wav
+tap PLAY
+wait 4000
+expect playing 1
+tap PLAY
+wait 900
+wavstop
+expect peak_db_max 0
+expect peak_db_min -30

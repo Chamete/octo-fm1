@@ -1,0 +1,947 @@
+# the played effects over one track. check_wavs.py: over track 2, which is empty, nothing of track 1 may change by a bit; over
+# track 1 all of them are heard
+wait 900
+master 4096
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w6
+tapkey w12
+wait 900
+tap SAVE
+wait 60
+tap SAVE
+wait 200
+expect unsaved 0
+press FX
+wait 600
+release FX
+wait 30
+expect screen 11
+expect over 0
+shot 1-all.png
+reboot
+wait 900
+wav dry.wav
+tap PLAY
+wait 490
+wait 1710
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+turn SELECT 1
+wait 1000
+expect over 1
+expect track 1
+reboot
+wait 900
+wav t1-0.wav
+tap PLAY
+wait 490
+key b0 down
+wait 40
+key w8 down
+wait 700
+key w8 up
+key b0 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-1.wav
+tap PLAY
+wait 490
+key b1 down
+wait 40
+key w8 down
+wait 700
+key w8 up
+key b1 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-2.wav
+tap PLAY
+wait 490
+key b2 down
+wait 40
+key w10 down
+wait 700
+key w10 up
+key b2 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-3.wav
+tap PLAY
+wait 490
+key b3 down
+wait 40
+key w3 down
+wait 700
+key w3 up
+key b3 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-4.wav
+tap PLAY
+wait 490
+key b4 down
+wait 40
+key w2 down
+wait 700
+key w2 up
+key b4 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-5.wav
+tap PLAY
+wait 490
+key b5 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b5 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-6.wav
+tap PLAY
+wait 490
+key b6 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b6 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-7.wav
+tap PLAY
+wait 490
+key b7 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b7 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-8.wav
+tap PLAY
+wait 490
+key b8 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b8 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-9.wav
+tap PLAY
+wait 490
+key b9 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b9 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t1-10.wav
+tap PLAY
+wait 490
+key b10 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b10 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+turn SELECT 1
+wait 1000
+expect over 2
+expect track 2
+shot 2-track.png
+reboot
+wait 900
+wav t2-0.wav
+tap PLAY
+wait 490
+key b0 down
+wait 40
+key w8 down
+wait 700
+key w8 up
+key b0 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-1.wav
+tap PLAY
+wait 490
+key b1 down
+wait 40
+key w8 down
+wait 700
+key w8 up
+key b1 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-2.wav
+tap PLAY
+wait 490
+key b2 down
+wait 40
+key w10 down
+wait 700
+key w10 up
+key b2 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-3.wav
+tap PLAY
+wait 490
+key b3 down
+wait 40
+key w3 down
+wait 700
+key w3 up
+key b3 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-4.wav
+tap PLAY
+wait 490
+key b4 down
+wait 40
+key w2 down
+wait 700
+key w2 up
+key b4 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-5.wav
+tap PLAY
+wait 490
+key b5 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b5 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-6.wav
+tap PLAY
+wait 490
+key b6 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b6 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-7.wav
+tap PLAY
+wait 490
+key b7 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b7 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-8.wav
+tap PLAY
+wait 490
+key b8 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b8 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-9.wav
+tap PLAY
+wait 490
+key b9 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b9 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+reboot
+wait 900
+wav t2-10.wav
+tap PLAY
+wait 490
+key b10 down
+wait 40
+key w12 down
+wait 700
+key w12 up
+key b10 up
+wait 970
+tap PLAY
+wait 1600
+wavstop
+wait 1000
+# SELECT back to all; GLO and a key: that track; leaving the page: all again
+turn SELECT -1
+turn SELECT -1
+wait 30
+expect over 0
+expect track 1
+turn SELECT -1
+wait 30
+expect over 0
+press GLO
+tapkey w2
+release GLO
+wait 40
+expect screen 11
+expect over 3
+expect track 3
+tap SEQ
+wait 40
+expect over 0
+expect track 3
+# kept with its track: LOW over 1, CRUSH over 2 on the same steps, then LOW over all in one of them
+press FX
+wait 600
+release FX
+turn SELECT 1
+wait 30
+expect over 1
+tap REC
+tap PLAY
+until step 4
+key b5 down
+wait 40
+key w10 down
+wait 300
+key w10 up
+key b5 up
+turn SELECT 1
+wait 30
+expect over 2
+until step 20
+key b7 down
+wait 30
+key w4 down
+wait 200
+expect punchnow 160
+key w4 up
+key b7 up
+turn SELECT -2
+wait 30
+expect lanehas1 32
+expect lanehas2 128
+expect lanehas0 0
+turn SELECT -1
+wait 30
+expect over 0
+until step 37
+key b5 down
+key w1 down
+wait 100
+key w1 up
+key b5 up
+wait 60
+expect lanehas0 32
+expect lanehas1 32
+# the track chosen while one is held: it goes over there
+until step 44
+key b3 down
+key w2 down
+wait 200
+turn SELECT 1
+wait 100
+expect over 1
+expect punchnow 8
+turn SELECT 1
+wait 60
+key w2 up
+key b3 up
+wait 400
+tap REC
+until step 74
+shot 3-kept.png
+key b5 down
+wait 40
+shot 4-kept.png
+# K4 with a track chosen: only what is kept over it. With ALL: everything
+expect over 2
+turn K4 40 10
+wait 60
+expect lanehas1 40
+key b5 up
+turn SELECT -1
+wait 1000
+key b5 down
+turn K4 40 10
+key b5 up
+wait 60
+expect lanehas1 8
+expect lanehas0 40
+turn SELECT -1
+wait 1000
+expect over 0
+key b3 down
+key b7 down
+key b5 down
+turn K4 40 10
+key b3 up
+key b7 up
+key b5 up
+wait 60
+expect lanehas 0
+expect lane 0
+tap PLAY
+wait 1000
+# all of them in turn over every place, kept and played at once: nothing breaks, and it is saved and read again
+wav stress.wav
+tap REC
+tap PLAY
+turn SELECT -1
+key b3 down
+wait 25
+key w4 down
+wait 300
+key w4 up
+key b3 up
+turn SELECT 2
+key b10 down
+wait 25
+key w2 down
+wait 40
+key w2 up
+key b10 up
+turn SELECT 2
+key b7 down
+wait 25
+key w8 down
+wait 90
+key w8 up
+key b7 up
+turn SELECT 2
+key b3 down
+wait 25
+key w15 down
+wait 300
+key w15 up
+key b3 up
+turn SELECT -2
+key b6 down
+wait 25
+key w4 down
+wait 90
+key w4 up
+key b6 up
+turn SELECT 3
+key b8 down
+wait 25
+key w12 down
+wait 40
+key w12 up
+key b8 up
+turn SELECT -2
+key b10 down
+wait 25
+key w2 down
+wait 40
+key w2 up
+key b10 up
+turn SELECT -1
+key b4 down
+wait 25
+key w0 down
+wait 300
+key w0 up
+key b4 up
+turn SELECT 3
+key b9 down
+wait 25
+key w12 down
+wait 300
+key w12 up
+key b9 up
+turn SELECT -2
+key b6 down
+wait 25
+key w14 down
+wait 160
+key w14 up
+key b6 up
+turn SELECT -2
+key b1 down
+wait 25
+key w1 down
+wait 300
+key w1 up
+key b1 up
+turn SELECT 3
+key b3 down
+wait 25
+key w8 down
+wait 300
+key w8 up
+key b3 up
+turn SELECT 1
+key b10 down
+wait 25
+key w9 down
+wait 300
+key w9 up
+key b10 up
+turn SELECT 2
+key b9 down
+wait 25
+key w11 down
+wait 300
+key w11 up
+key b9 up
+turn SELECT -1
+key b9 down
+wait 25
+key w7 down
+wait 40
+key w7 up
+key b9 up
+turn SELECT 3
+key b4 down
+wait 25
+key w5 down
+wait 160
+key w5 up
+key b4 up
+turn SELECT 3
+key b8 down
+wait 25
+key w3 down
+wait 90
+key w3 up
+key b8 up
+turn SELECT -1
+key b10 down
+wait 25
+key w8 down
+wait 40
+key w8 up
+key b10 up
+turn SELECT 3
+key b1 down
+wait 25
+key w15 down
+wait 300
+key w15 up
+key b1 up
+turn SELECT -3
+key b1 down
+wait 25
+key w11 down
+wait 300
+key w11 up
+key b1 up
+turn SELECT -1
+key b2 down
+wait 25
+key w0 down
+wait 300
+key w0 up
+key b2 up
+turn SELECT -3
+key b6 down
+wait 25
+key w3 down
+wait 40
+key w3 up
+key b6 up
+turn SELECT 2
+key b6 down
+wait 25
+key w10 down
+wait 160
+key w10 up
+key b6 up
+turn SELECT -3
+key b8 down
+wait 25
+key w7 down
+wait 160
+key w7 up
+key b8 up
+turn SELECT -3
+key b0 down
+wait 25
+key w2 down
+wait 40
+key w2 up
+key b0 up
+turn SELECT -1
+key b3 down
+wait 25
+key w13 down
+wait 160
+key w13 up
+key b3 up
+turn SELECT -1
+key b2 down
+wait 25
+key w1 down
+wait 160
+key w1 up
+key b2 up
+turn SELECT 1
+key b5 down
+wait 25
+key w4 down
+wait 300
+key w4 up
+key b5 up
+turn SELECT 3
+key b7 down
+wait 25
+key w12 down
+wait 40
+key w12 up
+key b7 up
+turn SELECT 1
+key b9 down
+wait 25
+key w8 down
+wait 90
+key w8 up
+key b9 up
+turn SELECT -1
+key b4 down
+wait 25
+key w13 down
+wait 160
+key w13 up
+key b4 up
+turn SELECT -3
+key b8 down
+wait 25
+key w10 down
+wait 300
+key w10 up
+key b8 up
+turn SELECT -3
+key b9 down
+wait 25
+key w10 down
+wait 300
+key w10 up
+key b9 up
+turn SELECT -3
+key b9 down
+wait 25
+key w4 down
+wait 160
+key w4 up
+key b9 up
+turn SELECT 3
+key b7 down
+wait 25
+key w11 down
+wait 160
+key w11 up
+key b7 up
+turn SELECT 3
+key b9 down
+wait 25
+key w8 down
+wait 300
+key w8 up
+key b9 up
+turn SELECT 3
+key b0 down
+wait 25
+key w1 down
+wait 40
+key w1 up
+key b0 up
+turn SELECT 3
+key b5 down
+wait 25
+key w8 down
+wait 300
+key w8 up
+key b5 up
+turn SELECT -2
+key b4 down
+wait 25
+key w10 down
+wait 160
+key w10 up
+key b4 up
+turn SELECT -1
+key b2 down
+wait 25
+key w10 down
+wait 160
+key w10 up
+key b2 up
+turn SELECT -3
+key b4 down
+wait 25
+key w12 down
+wait 40
+key w12 up
+key b4 up
+turn SELECT -1
+key b9 down
+wait 25
+key w4 down
+wait 90
+key w4 up
+key b9 up
+turn SELECT -2
+key b10 down
+wait 25
+key w8 down
+wait 160
+key w8 up
+key b10 up
+turn SELECT 3
+key b2 down
+wait 25
+key w13 down
+wait 40
+key w13 up
+key b2 up
+turn SELECT -1
+key b1 down
+wait 25
+key w10 down
+wait 90
+key w10 up
+key b1 up
+turn SELECT -3
+key b7 down
+wait 25
+key w5 down
+wait 160
+key w5 up
+key b7 up
+turn SELECT 2
+key b10 down
+wait 25
+key w6 down
+wait 300
+key w6 up
+key b10 up
+turn SELECT -3
+key b4 down
+wait 25
+key w7 down
+wait 40
+key w7 up
+key b4 up
+turn SELECT -1
+key b8 down
+wait 25
+key w6 down
+wait 90
+key w6 up
+key b8 up
+turn SELECT 3
+key b4 down
+wait 25
+key w10 down
+wait 40
+key w10 up
+key b4 up
+turn SELECT 2
+key b9 down
+wait 25
+key w11 down
+wait 90
+key w11 up
+key b9 up
+turn SELECT 2
+key b6 down
+wait 25
+key w9 down
+wait 160
+key w9 up
+key b6 up
+turn SELECT 3
+key b7 down
+wait 25
+key w11 down
+wait 300
+key w11 up
+key b7 up
+turn SELECT 2
+key b4 down
+wait 25
+key w13 down
+wait 300
+key w13 up
+key b4 up
+turn SELECT -2
+key b0 down
+wait 25
+key w13 down
+wait 90
+key w13 up
+key b0 up
+turn SELECT 2
+key b0 down
+wait 25
+key w15 down
+wait 300
+key w15 up
+key b0 up
+turn SELECT -3
+key b8 down
+wait 25
+key w7 down
+wait 300
+key w7 up
+key b8 up
+turn SELECT 2
+key b10 down
+wait 25
+key w9 down
+wait 160
+key w9 up
+key b10 up
+turn SELECT 2
+key b3 down
+wait 25
+key w2 down
+wait 160
+key w2 up
+key b3 up
+turn SELECT -3
+key b1 down
+wait 25
+key w7 down
+wait 40
+key w7 up
+key b1 up
+tap REC
+wait 3000
+expect playing 1
+tap PLAY
+wait 2500
+wavstop
+tap SEQ
+wait 30
+tap SAVE
+wait 200
+expect unsaved 0
+reboot
+wait 900
+expect lane 1
+expect trigs1 4

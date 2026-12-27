@@ -1,0 +1,83 @@
+# SETTINGS as a hand does it: open, change, leave in every way, open again, change
+wait 900
+press GLO
+wait 1200
+release GLO
+wait 500
+turn K1 -8 20
+wait 30
+expect set0 0
+turn K1 1
+wait 3000
+expect set0 1
+tap HOME
+wait 500
+press GLO
+wait 1200
+turn K1 1
+wait 300
+expect set0 2
+release GLO
+wait 1500
+expect screen 4
+turn K1 1
+wait 300
+expect set0 3
+press GLO
+wait 1200
+turn K1 1
+wait 100
+expect set0 4
+release GLO
+wait 300
+expect screen 4
+turn K1 1
+wait 300
+expect set0 5
+tap GLO
+wait 200
+tap GLO
+wait 200
+tap GLO
+wait 200
+expect setpage 3
+# INFO has nothing to turn: a knob goes to the first page and changes nothing
+turn K1 1
+wait 100
+expect setpage 0
+expect set0 5
+tap OCT-
+wait 100
+expect setpage 3
+# held again with it open: the first page as well
+press GLO
+wait 1200
+release GLO
+wait 200
+expect setpage 0
+turn K1 1
+wait 100
+expect set0 6
+tap GLO
+wait 200
+tap PLAY
+wait 200
+turn K1 1
+wait 100
+tap SEQ
+wait 100
+press GLO
+wait 1200
+release GLO
+wait 200
+expect setpage 0
+turn K2 -1
+wait 200
+expect set1 1
+turn ALGO 1
+wait 100
+expect engine 0
+turn PRESET 1
+wait 100
+expect preset 0
+expect unsaved 0

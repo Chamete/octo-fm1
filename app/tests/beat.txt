@@ -1,0 +1,92 @@
+# A beat and a bass line, programmed on the panel alone: phase 1's goal.
+wait 900
+expect track 1
+expect steps 1
+shot 1-empty.png
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+expect trig1.1 1
+expect trig1.13 1
+expect trig1.2 0
+tapkey w12
+expect trig1.13 0
+tapkey w12
+# track 2, by its black key: a snare
+press GLO
+tapkey b1
+release GLO
+wait 30
+expect track 2
+tapkey w4
+tapkey w12
+# track 3, by SELECT: hats
+turn SELECT 1
+wait 30
+expect track 3
+tapkey w0
+tapkey w2
+tapkey w4
+tapkey w6
+tapkey w8
+tapkey w10
+tapkey w12
+tapkey w14
+# track 5: a bass; a step held and SELECT turned changes its note, and letting go keeps the step
+press GLO
+tapkey b4
+release GLO
+wait 30
+expect track 5
+tapkey w0
+tapkey w3
+key w6 down
+wait 30
+turn SELECT 3
+wait 30
+expect note5.7 39
+expect overlay 1
+shot 2-note.png
+key w6 up
+wait 1000
+expect trig5.7 1
+tapkey w10
+expect note5.11 39
+wait 1000
+shot 3-steps.png
+tap PLAY
+wait 40
+expect playing 1
+wav beat.wav
+wait 4000
+shot 4-playing.png
+expect voices >1
+turn K1 10
+wait 30
+expect p0 44
+shot 5-knob.png
+wait 3000
+wavstop
+expect peak_db_min -14
+expect peak_db_max 0
+tap PLAY
+wait 3500
+expect playing 0
+expect voices 0
+# saved, and there after a restart
+expect unsaved 1
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 30
+expect unsaved 0
+reboot
+wait 900
+expect trig1.1 1
+expect note5.7 39
+press GLO
+tapkey b4
+release GLO
+expect p0 44

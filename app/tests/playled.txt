@@ -1,0 +1,57 @@
+# PLAY's lights: green and red (3) stopped; playing, green (1) for the first half of every beat: 250 ms on, 250 off at 120
+wait 900
+expect bpm 120
+expect playled 3
+tap PLAY
+wait 60
+expect playled 1
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+tap PLAY
+wait 60
+expect playled 3
+# and with the octopus on
+tap PLAY
+wait 15500
+expect dance 1
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+wait 125
+leds
+tap PLAY
+wait 60
+expect playled 3

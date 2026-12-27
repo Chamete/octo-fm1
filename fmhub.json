@@ -1,0 +1,8 @@
+{
+  "what": "An eight-track groovebox with drums and synths in one. Up to 64 steps a track, sound changes on single steps, an arpeggiator, live effects you can record, 16 clips and a song mode, on big, clear pages. An octopus dances to your eight tracks.",
+  "author": "Chamete",
+  "kinds": ["groove"],
+  "image": "docs/img/steps.png",
+  "color": "#FF9628",
+  "sounds": "none"
+}

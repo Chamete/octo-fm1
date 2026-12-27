@@ -1,0 +1,181 @@
+# Leaving a clip puts its effects back as they were saved
+wait 900
+# clip 1, with a FILTER of its own, a DELAY and a MIX DRIVE, saved; clip 2 a copy
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w0
+wait 30
+tap FX
+wait 30
+turn K1 -20
+wait 30
+turn K3 30
+wait 30
+expect fx1.0 -20
+expect fx1.2 30
+tap HOME
+wait 40
+key w0 down
+wait 600
+tapkey w1
+wait 40
+key w0 up
+wait 40
+expect full2 1
+# never saved: nothing to go back to, it keeps them
+tapkey w1
+wait 60
+expect clip 2
+tapkey w0
+wait 60
+expect clip 1
+expect fx1.0 -20
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 100
+expect unsaved 0
+# played with, on all three pages, and a step too
+tap FX
+wait 30
+turn K1 -30
+wait 30
+turn K4 40
+wait 30
+tap FX
+wait 30
+turn K2 15
+wait 30
+tap FX
+wait 30
+turn K2 25
+wait 30
+expect fx1.0 -50
+expect mix1 25
+expect unsaved 1
+expect unsavedbits 0
+tap HOME
+wait 40
+tapkey w1
+wait 60
+expect clip 2
+expect fx1.0 -20
+expect mix1 0
+expect unsaved 0
+tapkey w0
+wait 60
+expect clip 1
+expect fx1.0 -20
+expect fx1.2 30
+expect fx1.3 0
+expect mix1 0
+# what is not an effect stays: a step
+tap SEQ
+wait 30
+tapkey w4
+wait 30
+expect trig1.5 1
+tap FX
+wait 30
+turn K1 40
+wait 30
+expect fx1.0 >0
+tap HOME
+wait 40
+tapkey w1
+wait 60
+tapkey w0
+wait 60
+expect fx1.0 -20
+expect trig1.5 1
+expect unsavedbits 1
+# SAVE keeps the new ones
+tap FX
+wait 30
+turn K1 -10
+wait 30
+tap SAVE
+wait 100
+expect unsaved 0
+tap HOME
+wait 40
+tapkey w1
+wait 60
+tapkey w0
+wait 60
+expect fx1.0 -30
+# the same with the music going: they last until the bar changes, and the song does it too
+tap FX
+wait 30
+turn K1 -10
+wait 30
+tap HOME
+wait 40
+tap PLAY
+wait 200
+tapkey w1
+wait 300
+expect clip 1
+expect fx1.0 -40
+wait 2000
+expect clip 2
+tapkey w0
+wait 2300
+expect clip 1
+expect fx1.0 -30
+tap PLAY
+wait 100
+# the same clip pressed again: no change of clip, they stay
+tap FX
+wait 30
+turn K1 -5
+wait 30
+tap HOME
+wait 40
+tapkey w0
+wait 60
+expect fx1.0 -35
+# after a restart: the saved ones
+reboot
+wait 900
+expect fx1.0 -30
+# and when the song goes from one clip to the next
+tap SEQ
+wait 40
+tap HOME
+wait 40
+expect clip 1
+tap HOME
+wait 40
+expect screen 7
+tapkey w0
+wait 40
+tapkey w1
+wait 40
+expect parts 2
+turn K1 -5
+wait 40
+expect part 1
+tap PLAY
+wait 200
+expect clip 1
+expect song 1
+tap FX
+wait 30
+expect fxpage 0
+turn K1 -12
+wait 30
+expect fx1.0 -42
+wait 2300
+expect clip 2
+tap PLAY
+wait 60
+tap HOME
+wait 40
+tapkey w0
+wait 60
+expect clip 1
+expect fx1.0 -30

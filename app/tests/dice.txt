@@ -1,0 +1,1484 @@
+# CHANCE over 640 steps: eight tracks, one value each. All at once also shows that each throws its own
+wait 900
+tap GLO
+wait 40
+tap GLO
+wait 40
+turn K1 127
+wait 40
+expect bpm 240
+tap SEQ
+wait 40
+press GLO
+tapkey b0
+release GLO
+wait 20
+key w0 down
+wait 15
+key w0 up
+wait 15
+key w1 down
+wait 15
+key w1 up
+wait 15
+key w2 down
+wait 15
+key w2 up
+wait 15
+key w3 down
+wait 15
+key w3 up
+wait 15
+key w4 down
+wait 15
+key w4 up
+wait 15
+key w5 down
+wait 15
+key w5 up
+wait 15
+key w6 down
+wait 15
+key w6 up
+wait 15
+key w7 down
+wait 15
+key w7 up
+wait 15
+key w8 down
+wait 15
+key w8 up
+wait 15
+key w9 down
+wait 15
+key w9 up
+wait 15
+key w10 down
+wait 15
+key w10 up
+wait 15
+key w11 down
+wait 15
+key w11 up
+wait 15
+key w12 down
+wait 15
+key w12 up
+wait 15
+key w13 down
+wait 15
+key w13 up
+wait 15
+key w14 down
+wait 15
+key w14 up
+wait 15
+key w15 down
+wait 15
+key w15 up
+wait 15
+expect chance1.16 100
+press GLO
+tapkey b1
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance2.16 90
+key w15 down
+wait 700
+shot step16.png
+key w15 up
+wait 30
+press GLO
+tapkey b2
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance3.16 75
+press GLO
+tapkey b3
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance4.16 60
+press GLO
+tapkey b4
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance5.16 50
+press GLO
+tapkey b5
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance6.16 40
+press GLO
+tapkey b6
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance7.16 25
+press GLO
+tapkey b7
+release GLO
+wait 20
+key w0 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w0 up
+wait 15
+key w1 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w1 up
+wait 15
+key w2 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w2 up
+wait 15
+key w3 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w3 up
+wait 15
+key w4 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w4 up
+wait 15
+key w5 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w5 up
+wait 15
+key w6 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w6 up
+wait 15
+key w7 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w7 up
+wait 15
+key w8 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w8 up
+wait 15
+key w9 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w9 up
+wait 15
+key w10 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w10 up
+wait 15
+key w11 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w11 up
+wait 15
+key w12 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w12 up
+wait 15
+key w13 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w13 up
+wait 15
+key w14 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w14 up
+wait 15
+key w15 down
+wait 15
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+turn ALGO -1
+wait 12
+key w15 up
+wait 15
+expect chance8.16 10
+shot steps.png
+tap PLAY
+wait 39990
+tap PLAY
+wait 100
+expect fired1 >638
+expect fired2 >544
+expect fired3 >435
+expect fired4 >333
+expect fired5 >268
+expect fired6 >205
+expect fired7 >115
+expect fired8 >32
+expect fired2 <607
+expect fired3 <524
+expect fired4 <434
+expect fired5 <371
+expect fired6 <306
+expect fired7 <204
+expect fired8 <95

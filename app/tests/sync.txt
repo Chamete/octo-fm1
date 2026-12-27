@@ -1,0 +1,209 @@
+# SYNC IN: tempo, PLAY and STOP from MIDI. midiclock: ticks beside the script, each up to so many ms late
+wait 900
+master 4096
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+wait 700
+tap SEQ
+tap SEQ
+tap SAVE
+wait 60
+tap SAVE
+wait 200
+expect unsaved 0
+# OFF, as it comes: nothing of it does anything
+midiclock 90
+midi FA
+wait 1500
+expect playing 0
+expect tempo 120
+expect sync 0
+midi FC
+midiclock 0
+wait 700
+press GLO
+wait 1000
+release GLO
+tap GLO
+tap GLO
+wait 60
+expect setpage 2
+turn K3 1
+wait 60
+expect set10 1
+expect sync 1
+shot 1-waits.png
+# ticks alone: the tempo, and nobody plays
+midiclock 90 1
+wait 2500
+expect playing 0
+expect sync 2
+expect tempo 90
+expect bpm 120
+shot 2-follows.png
+tap GLO
+tap SEQ
+tap GLO
+tap GLO
+wait 60
+expect screen 3
+shot 3-tempo.png
+turn K1 3
+wait 60
+expect bpm 120
+expect tempo 90
+wait 1000
+tap SEQ
+# Start: with the next tick. The click of the other one is at 0, 666.7... ms
+midi FA
+midiclock 90 1
+wav start90.wav
+wait 8000
+expect playing 1
+expect tempo 90
+# and Stop
+midi FC
+wait 60
+expect playing 0
+wait 1200
+wavstop
+# the tempo changes on the way: 90 to 132, then in one jump to 70
+midi FA
+midiclock 90 1
+wait 2670
+midiclock 100 1 on
+wait 1200
+midiclock 116 1 on
+wait 1200
+midiclock 132 1 on
+wait 3000
+expect tempo 132
+midiclock 70 1 on
+wait 4000
+expect tempo 70
+expect playing 1
+# another Start while it plays: from the beginning
+midi FA
+midiclock 120
+wait 40
+expect step 0
+wait 1000
+expect step 8
+# Stop, and on from where it was; from a place in the song (bar 3, step 5: 36 steps)
+midi FC
+wait 100
+midi FB
+midiclock 120
+wait 60
+expect step >8
+expect step <11
+midi FC
+midiclock 0
+wait 60
+midi F2 24 00
+midi FB
+midiclock 120
+wait 60
+expect step 36
+wait 250
+expect step 38
+# PLAY by hand under it: stops, and comes in where the other one is
+tap PLAY
+wait 440
+expect playing 0
+tap PLAY
+wait 250
+expect playing 1
+expect step >43
+expect step <46
+# no more ticks: it goes on at the last tempo; stopped, the project's own is back
+midiclock 0
+wait 1500
+expect sync 2
+expect playing 1
+tap PLAY
+wait 200
+expect sync 1
+expect tempo 120
+# SWING, and a clip that comes at the bar under it
+tap GLO
+tap GLO
+wait 30
+expect screen 3
+turn K2 10
+wait 30
+tap SEQ
+midi FA
+midiclock 100 1
+wav swing.wav
+wait 5000
+midi FC
+wait 1000
+wavstop
+tap HOME
+key w0 down
+wait 700
+tapkey w1
+key w0 up
+wait 60
+midi FA
+midiclock 120
+wait 300
+tapkey w1
+wait 1500
+expect clip 1
+wait 300
+expect clip 2
+expect step <3
+wait 2000
+expect step >14
+midi FC
+wait 100
+# the song from outside, on its screen
+tap HOME
+wait 40
+expect screen 7
+tapkey w0
+tapkey w1
+wait 40
+expect parts 2
+turn K1 -4
+wait 40
+expect part 1
+midi FA
+midiclock 120
+wait 100
+expect song 1
+expect songpart 1
+wait 2000
+expect songpart 2
+expect clip 2
+wait 2100
+expect playing 0
+expect song 0
+midi FC
+midiclock 0
+wait 800
+# kept in the settings; and OFF again it is its own
+expect set10 1
+tap SEQ
+midiclock 90
+wait 1000
+expect tempo 90
+press GLO
+wait 1000
+release GLO
+tap GLO
+tap GLO
+wait 60
+expect setpage 2
+turn K3 -1
+wait 60
+expect sync 0
+expect tempo 120
+midiclock 0

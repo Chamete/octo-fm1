@@ -1,0 +1,64 @@
+# Sidechain: with SOURCE 2 and nobody giving way, the sound of SOURCE 0 (check_wavs.py: same0 against same2 and same1)
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w0
+wait 30
+tapkey w4
+wait 30
+tapkey w8
+wait 30
+tap LFO
+wait 40
+turn K3 40
+wait 40
+press GLO
+tapkey b1
+release GLO
+wait 30
+turn K3 -50
+wait 40
+tap SEQ
+wait 40
+tapkey w2
+wait 30
+tapkey w6
+wait 30
+press GLO
+tapkey b5
+release GLO
+wait 30
+tapkey w0
+wait 30
+tapkey w7
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+turn K3 90
+wait 30
+expect mix2 90
+tap FX
+wait 30
+expect fxpage 3
+turn K1 1
+wait 60
+turn K1 1
+wait 60
+expect side0 2
+wait 2000
+wav all.wav
+tap PLAY
+wait 2100
+midi 91 40 64
+wait 700
+midi 81 40 00
+wait 300
+tap PLAY
+wait 600
+wavstop

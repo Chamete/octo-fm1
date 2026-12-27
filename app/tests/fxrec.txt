@@ -1,0 +1,340 @@
+# effects played with PLAY and REC on stay in the clip's steps. 120 BPM: a step is 125 ms. check_wavs.py listens to the files
+wait 900
+master 4096
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+press GLO
+tapkey b4
+release GLO
+tapkey w2
+tapkey w6
+tapkey w10
+tapkey w14
+wait 700
+wav dry.wav
+tap PLAY
+wait 3990
+tap PLAY
+wait 1200
+wavstop
+expect lane 0
+# REC off: nothing stays
+tap PLAY
+wait 300
+press FX
+key b5 down
+key w0 down
+wait 400
+key w0 up
+key b5 up
+release FX
+wait 200
+expect lanehas 0
+tap REC
+# three steps, 5 to 7
+until step 20
+press FX
+key b5 down
+key w3 down
+wait 375
+key w3 up
+wait 60
+expect lane 1
+expect lane5.1 112
+expect punch 0
+# in the next bar it comes back alone
+until step 34
+expect punchnow 0
+until step 37
+wait 20
+expect punchnow 32
+expect amt5 3
+key b5 up
+until step 40
+wait 20
+expect punchnow 0
+# a tap shorter than a step: the nearest one
+until step 41
+key b7 down
+key w9 down
+wait 40
+key w9 up
+key b7 up
+wait 200
+expect lane7.1 512
+# the white key 10 ms before the black one: the effect chosen before is not kept
+until step 46
+key w9 down
+wait 10
+key b8 down
+wait 60
+key w9 up
+key b8 up
+wait 100
+expect lane8.1 16384
+expect lanehas 416
+key b8 down
+turn K4 40 10
+key b8 up
+wait 100
+expect lanehas 160
+# HIGH over LOW: one filter at a time; CRUSH stays with it
+until step 69
+key b6 down
+key w12 down
+wait 120
+key w12 up
+key b6 up
+release FX
+wait 100
+expect lane6.1 32
+expect lane5.1 80
+expect lane7.1 512
+expect locks 4
+tap REC
+expect unsaved 1
+wait 300
+press FX
+wait 600
+release FX
+wait 30
+expect punchscr 1
+tapkey b5
+wait 40
+shot 1-lane.png
+key b5 down
+wait 40
+shot 2-clear.png
+# K4 a little, back, and all of the way: that effect alone, and no more by going on
+turn K4 10 10
+wait 100
+expect lanehas 224
+shot 3-turn.png
+turn K4 40 10
+wait 100
+expect lanehas 192
+shot 4-cleared.png
+key b5 up
+turn K4 10 10
+wait 60
+expect lanehas 192
+wait 1200
+# PLAY off and on: from its first step; saved and read again
+tap PLAY
+wait 100
+expect punchnow 0
+tap SEQ
+wait 30
+tap SAVE
+wait 60
+tap SAVE
+wait 200
+expect unsaved 0
+reboot
+wait 900
+expect lanehas 192
+expect lane6.1 32
+expect lane7.1 512
+expect trigs1 4
+# a step's locks and the lane share the table: track 7 step 10 cleared, CRUSH (7) there stays
+press GLO
+tapkey b7
+release GLO
+wait 30
+tapkey w9
+wait 40
+tapkey w9
+wait 40
+expect lane7.1 512
+# a copy takes them, a cleared one has none
+tap HOME
+key w0 down
+wait 700
+tapkey w1
+key w0 up
+wait 60
+tapkey w1
+wait 200
+expect clip 2
+expect lanehas 192
+press FX
+wait 600
+release FX
+key b6 down
+key b7 down
+turn K4 40 10
+wait 60
+key b6 up
+key b7 up
+expect lanehas 0
+expect lane 0
+wait 600
+tap HOME
+wait 30
+tapkey w0
+wait 200
+expect clip 1
+expect lanehas 192
+tap SEQ
+wait 30
+# the clip grows to two bars: the kept bar goes on in both, and recording in the second makes the lane as long
+press FX
+wait 600
+release FX
+key b6 down
+key b7 down
+turn K4 40 10
+key b6 up
+key b7 up
+wait 1000
+expect lanehas 0
+tap REC
+tap PLAY
+until step 2
+key b7 down
+key w15 down
+wait 115
+key w15 up
+key b7 up
+wait 60
+expect lane 1
+expect lane7.1 4
+tap SEQ
+tap GLO
+tap GLO
+wait 30
+expect screen 3
+turn K4 1
+wait 60
+expect len1 32
+until step 18
+wait 20
+expect punchnow 128
+until step 22
+press FX
+key b7 down
+key w5 down
+wait 115
+key w5 up
+key b7 up
+release FX
+wait 60
+expect lane 2
+expect lane7.1 4
+expect lane7.2 68
+tap REC
+tap PLAY
+wait 200
+# the sounds: two bars; the effect recorded live in the first, and by itself in the second
+tap GLO
+tap GLO
+wait 30
+expect screen 3
+turn K4 -1
+wait 60
+expect len1 16
+press FX
+wait 600
+release FX
+key b7 down
+turn K4 40 10
+key b7 up
+wait 1500
+expect lanehas 0
+wav low.wav
+tap REC
+tap PLAY
+until step 4
+key b5 down
+key w12 down
+wait 495
+key w12 up
+key b5 up
+wait 3000
+tap PLAY
+wait 1200
+wavstop
+expect lane5.1 240
+key b5 down
+turn K4 40 10
+key b5 up
+wait 1500
+expect lanehas 0
+# REPEAT of a sixteenth on steps 9-12: step 9 four times
+tap PLAY
+until step 8
+key b0 down
+key w5 down
+wait 495
+key w5 up
+key b0 up
+tap PLAY
+wait 100
+expect lane0.1 3840
+tap REC
+wait 1500
+wav repeat.wav
+tap PLAY
+wait 3990
+tap PLAY
+wait 1200
+wavstop
+# eight at once over four bars: more than the table holds. It says so, and goes on; another clip meanwhile
+tap GLO
+tap GLO
+wait 30
+expect screen 3
+turn K4 3
+wait 60
+expect len1 64
+press FX
+wait 600
+release FX
+key b0 down
+turn K4 40 10
+wait 600
+expect lanehas 0
+wav all.wav
+tap REC
+tap PLAY
+wait 60
+key b3 down
+key b4 down
+key b6 down
+key b7 down
+key b8 down
+key b9 down
+key b10 down
+key w10 down
+wait 8200
+expect locks 448
+expect lane 4
+expect lanehas 2009
+key w10 up
+key b0 up
+key b3 up
+key b4 up
+key b6 up
+key b7 up
+key b8 up
+key b9 up
+key b10 up
+tap REC
+wait 100
+expect punch 0
+expect playing 1
+wait 2000
+tap HOME
+tapkey w1
+until clip 2
+wait 60
+expect lanehas 0
+wait 1000
+tap PLAY
+wait 1200
+wavstop

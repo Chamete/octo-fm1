@@ -1,0 +1,104 @@
+# The pictures that move: SOUND's wave, the point on LFO and ENV, ARP's note
+wait 900
+tap EDIT
+wait 60
+shot 1-still.png
+turn SELECT 4
+wait 40
+expect track 5
+tap SEQ
+wait 40
+tapkey w0
+wait 30
+tapkey w2
+wait 30
+tapkey w4
+wait 30
+tapkey w6
+wait 30
+tapkey w9
+wait 30
+tapkey w12
+wait 30
+tap EDIT
+wait 60
+tap PLAY
+wait 700
+shot 2-wave.png
+turn K2 40
+wait 200
+expect overlay 1
+shot 3-knob.png
+wait 1200
+turn PRESET 1
+wait 400
+shot 4-preset.png
+wait 900
+tap EDIT
+wait 300
+shot 5-page2.png
+tap LFO
+wait 60
+turn K3 40
+wait 60
+expect overlay 0
+wait 300
+shot 6-lfo.png
+wait 300
+shot 7-lfo.png
+turn K2 4
+wait 700
+shot 8-rand.png
+tap ENV
+wait 60
+turn K3 30
+wait 1000
+turn K2 20
+wait 60
+expect overlay 0
+wait 200
+shot 9-env.png
+tap SEQ
+wait 40
+tap SEQ
+wait 300
+expect steps 0
+shot a-keys.png
+tap PLAY
+wait 1500
+tap ARP
+wait 40
+tap ARP
+wait 1200
+key w0 down
+wait 20
+key w2 down
+wait 20
+key w4 down
+wait 20
+key w6 down
+wait 700
+shot b-arp.png
+turn K3 1
+wait 60
+expect overlay 0
+wait 300
+shot c-arp.png
+key w0 up
+key w2 up
+key w4 up
+key w6 up
+wait 1500
+tap EDIT
+wait 200
+shot d-after.png
+tap FX
+wait 60
+turn K1 20
+wait 1400
+shot e-filter.png
+tap EDIT
+wait 60
+turn SELECT -1
+wait 80
+shot f-other-track.png

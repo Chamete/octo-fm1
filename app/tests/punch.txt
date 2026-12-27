@@ -1,0 +1,1146 @@
+# FX held: the black keys are effects, the white ones how much. check_wavs.py listens to the files
+wait 900
+master 4096
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w8
+press GLO
+tapkey b1
+release GLO
+tapkey w4
+tapkey w12
+press GLO
+tapkey b3
+release GLO
+tapkey w2
+tapkey w6
+tapkey w10
+tapkey w14
+press GLO
+tapkey b5
+release GLO
+tapkey w0
+tapkey w3
+tapkey w7
+tapkey w11
+wait 700
+expect steps 1
+expect screen 0
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 100
+expect unsaved 0
+expect trigs6 4
+# a tap goes through its pages as ever, a long press through none
+tap FX
+wait 30
+expect screen 5
+expect fxpage 0
+tap FX
+wait 30
+expect fxpage 1
+tap FX
+tap FX
+tap FX
+wait 30
+expect fxpage 4
+tap FX
+wait 30
+expect fxpage 0
+tap SEQ
+wait 30
+press FX
+wait 100
+expect punchscr 0
+wait 300
+expect punchscr 0
+wait 120
+expect punchscr 1
+shot 1-held.png
+leds
+release FX
+wait 40
+# half a second: it stays with FX let go
+expect punchscr 1
+expect screen 11
+tapkey b7
+key w5 down
+wait 30
+expect punch 128
+expect amt7 5
+key w5 up
+wait 30
+expect punch 0
+expect trigs6 4
+expect track 6
+# with PLAY, SEL and its mutes, GLO and its tracks it is still there
+tap PLAY
+wait 60
+expect playing 1
+tap PLAY
+press SEL
+tapkey w1
+release SEL
+wait 30
+expect mute2 1
+press SEL
+tapkey w1
+release SEL
+wait 30
+expect mute2 0
+expect screen 11
+press GLO
+tapkey w2
+wait 30
+expect track 3
+release GLO
+wait 30
+expect screen 11
+turn SELECT 3
+wait 30
+expect track 6
+wait 1000
+# held again it stays; used with a key as well; a tap goes to the main page of effects
+press FX
+wait 600
+release FX
+wait 30
+expect screen 11
+press FX
+key w3 down
+wait 30
+expect punch 128
+key w3 up
+release FX
+wait 30
+expect screen 11
+tap FX
+wait 30
+expect screen 5
+expect fxpage 0
+expect punchscr 0
+tap FX
+wait 30
+expect fxpage 1
+# SEQ leaves it without turning steps into notes, ARP and EDIT open theirs as if from elsewhere
+press FX
+wait 600
+release FX
+tap SEQ
+wait 30
+expect screen 0
+expect steps 1
+press FX
+wait 600
+release FX
+tap ARP
+wait 30
+expect screen 10
+expect arp1 0
+tap SEQ
+wait 30
+# a short one, used: back to where it was
+press FX
+key w3 down
+wait 100
+expect punch 128
+expect screen 0
+key w3 up
+release FX
+wait 40
+expect screen 0
+expect punchscr 0
+# FX and another button at once: that button's screen, and it stays there
+press FX
+wait 50
+tap HOME
+wait 600
+expect screen 6
+release FX
+wait 30
+expect screen 6
+tap SEQ
+wait 30
+tap SAVE
+wait 100
+expect unsaved 0
+# a black key chooses, in silence; a white one plays it while held, and says how much
+press FX
+wait 30
+key b5 down
+wait 30
+expect punch 0
+expect punchscr 1
+shot 2-chosen.png
+key b5 up
+wait 30
+expect punch 0
+key w15 down
+wait 30
+expect punch 32
+expect amt5 15
+shot 3-low-most.png
+key w3 down
+wait 30
+expect amt5 3
+key w3 up
+wait 30
+expect punch 32
+expect amt5 15
+key w15 up
+wait 30
+expect punch 0
+expect amt5 15
+# the black key held as well: the same
+key b5 down
+key w7 down
+wait 30
+expect punch 32
+expect amt5 7
+key b5 up
+wait 30
+expect punch 32
+# another one chosen with the white key down: that one
+tapkey b10
+wait 30
+expect punch 1024
+expect amt10 7
+key w7 up
+wait 30
+expect punch 0
+# several black keys held: all of them, but one filter at a time
+key b5 down
+key b7 down
+wait 30
+expect punch 0
+key w4 down
+wait 30
+expect punch 160
+expect amt5 4
+expect amt7 4
+shot 4-two.png
+key b6 down
+wait 30
+expect punch 192
+key b6 up
+key b7 up
+key b5 up
+wait 30
+expect punch 32
+# FX let go first: it lasts as long as the key, and the other keys are still effects
+release FX
+wait 30
+expect punch 32
+expect screen 11
+key w9 down
+wait 30
+expect amt5 9
+key w9 up
+key w4 up
+wait 40
+expect punch 0
+expect punchscr 1
+tap SEQ
+wait 30
+expect punchscr 0
+expect steps 1
+expect screen 0
+expect track 6
+expect trigs6 4
+expect trigs1 2
+expect unsaved 0
+# a key that was a step before FX stays one
+key w0 down
+wait 40
+press FX
+wait 30
+expect screen 5
+expect punch 0
+release FX
+key w0 up
+wait 40
+expect trigs6 4
+tap SEQ
+wait 30
+expect screen 0
+expect punchscr 0
+press FX
+key b4 down
+key w0 down
+wait 40
+shot 5-pitch.png
+expect amt4 0
+key w0 up
+key b4 up
+key b0 down
+key w15 down
+wait 40
+shot 6-repeat.png
+key w15 up
+key b0 up
+release FX
+wait 40
+# the sounds. Each: a bar as it is, a bar with it, a bar after
+wait 1200
+wav dry.wav
+tap PLAY
+wait 5990
+tap PLAY
+wait 1200
+wavstop
+wav repeat-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b0 down
+key w0 down
+wait 1960
+key w0 up
+key b0 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav repeat-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b0 down
+key w15 down
+wait 1960
+key w15 up
+key b0 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav reverse-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b1 down
+key w0 down
+wait 1960
+key w0 up
+key b1 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav reverse-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b1 down
+key w15 down
+wait 1960
+key w15 up
+key b1 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav scratch-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b2 down
+key w0 down
+wait 1960
+key w0 up
+key b2 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav scratch-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b2 down
+key w15 down
+wait 1960
+key w15 up
+key b2 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav stop-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b3 down
+key w0 down
+wait 1960
+key w0 up
+key b3 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav stop-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b3 down
+key w15 down
+wait 1960
+key w15 up
+key b3 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav pitch-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b4 down
+key w0 down
+wait 1960
+key w0 up
+key b4 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav pitch-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b4 down
+key w15 down
+wait 1960
+key w15 up
+key b4 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav low-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b5 down
+key w0 down
+wait 1960
+key w0 up
+key b5 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav low-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b5 down
+key w15 down
+wait 1960
+key w15 up
+key b5 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav high-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b6 down
+key w0 down
+wait 1960
+key w0 up
+key b6 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav high-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b6 down
+key w15 down
+wait 1960
+key w15 up
+key b6 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav crush-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b7 down
+key w0 down
+wait 1960
+key w0 up
+key b7 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav crush-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b7 down
+key w15 down
+wait 1960
+key w15 up
+key b7 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav echo-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b8 down
+key w0 down
+wait 1960
+key w0 up
+key b8 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav echo-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b8 down
+key w15 down
+wait 1960
+key w15 up
+key b8 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav verb-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b9 down
+key w0 down
+wait 1960
+key w0 up
+key b9 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav verb-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b9 down
+key w15 down
+wait 1960
+key w15 up
+key b9 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav gate-lo.wav
+tap PLAY
+wait 1990
+press FX
+key b10 down
+key w0 down
+wait 1960
+key w0 up
+key b10 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav gate-hi.wav
+tap PLAY
+wait 1990
+press FX
+key b10 down
+key w15 down
+wait 1960
+key w15 up
+key b10 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav repeat-mid.wav
+tap PLAY
+wait 1990
+press FX
+key b0 down
+key w5 down
+wait 1960
+key w5 up
+key b0 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+wav repeat-beat.wav
+tap PLAY
+wait 1990
+press FX
+key b0 down
+key w11 down
+wait 1960
+key w11 up
+key b0 up
+release FX
+wait 2040
+tap PLAY
+wait 1200
+wavstop
+wait 1500
+# let go, the steps are where they would have been; also over the end of the bar and with every length in turn
+tap PLAY
+wait 500
+expect step >2
+press FX
+key b0 down
+
+key w0 down
+wait 137
+key w0 up
+key w1 down
+wait 137
+key w1 up
+key w2 down
+wait 137
+key w2 up
+key w3 down
+wait 137
+key w3 up
+key w4 down
+wait 137
+key w4 up
+key w5 down
+wait 137
+key w5 up
+key w6 down
+wait 137
+key w6 up
+key w7 down
+wait 137
+key w7 up
+key w8 down
+wait 137
+key w8 up
+key w9 down
+wait 137
+key w9 up
+key w10 down
+wait 137
+key w10 up
+key w11 down
+wait 137
+key w11 up
+key w12 down
+wait 137
+key w12 up
+key w13 down
+wait 137
+key w13 up
+key w14 down
+wait 137
+key w14 up
+key w15 down
+wait 137
+key w15 up
+key w15 down
+wait 137
+key w15 up
+key w2 down
+wait 137
+key w2 up
+key w9 down
+wait 137
+key w9 up
+key w0 down
+wait 137
+key w0 up
+key w14 down
+wait 137
+key w14 up
+key w5 down
+wait 137
+key w5 up
+key b0 up
+release FX
+wait 30
+expect playing 1
+# everything at once, stopped and started under it
+press FX
+key b0 down
+key b3 down
+key b4 down
+key b6 down
+key b7 down
+key b8 down
+key b9 down
+key b10 down
+key w10 down
+wav all.wav
+wait 1000
+tap PLAY
+wait 200
+tap PLAY
+wait 1500
+key b3 up
+key b1 down
+wait 700
+key b2 down
+wait 700
+key b1 up
+key b2 up
+wait 500
+wavstop
+key w10 up
+key b0 up
+key b4 up
+key b6 up
+key b7 up
+key b8 up
+key b9 up
+key b10 up
+release FX
+wait 100
+expect punch 0
+# another clip in the middle of a REPEAT
+tap HOME
+key w0 down
+wait 700
+tapkey w1
+key w0 up
+wait 40
+expect full2 1
+press FX
+tapkey b0
+release FX
+wait 30
+tapkey w1
+press FX
+key w8 down
+wait 30
+expect punch 1
+wait 2300
+expect clip 2
+expect punch 1
+key w8 up
+release FX
+wait 500
+expect playing 1
+tap PLAY
+# a long note under each: nothing may click as it comes and goes (stopped)
+wait 2500
+wav long-repeat-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b0 down
+key w3 down
+wait 700
+key w3 up
+key b0 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-repeat-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b0 down
+key w15 down
+wait 700
+key w15 up
+key b0 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-reverse-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b1 down
+key w3 down
+wait 700
+key w3 up
+key b1 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-reverse-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b1 down
+key w15 down
+wait 700
+key w15 up
+key b1 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-scratch-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b2 down
+key w3 down
+wait 700
+key w3 up
+key b2 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-scratch-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b2 down
+key w15 down
+wait 700
+key w15 up
+key b2 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-stop-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b3 down
+key w3 down
+wait 700
+key w3 up
+key b3 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-stop-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b3 down
+key w15 down
+wait 700
+key w15 up
+key b3 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-pitch-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b4 down
+key w3 down
+wait 700
+key w3 up
+key b4 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-pitch-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b4 down
+key w15 down
+wait 700
+key w15 up
+key b4 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-low-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b5 down
+key w3 down
+wait 700
+key w3 up
+key b5 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-low-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b5 down
+key w15 down
+wait 700
+key w15 up
+key b5 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-high-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b6 down
+key w3 down
+wait 700
+key w3 up
+key b6 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-high-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b6 down
+key w15 down
+wait 700
+key w15 up
+key b6 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-crush-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b7 down
+key w3 down
+wait 700
+key w3 up
+key b7 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-crush-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b7 down
+key w15 down
+wait 700
+key w15 up
+key b7 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-echo-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b8 down
+key w3 down
+wait 700
+key w3 up
+key b8 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-echo-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b8 down
+key w15 down
+wait 700
+key w15 up
+key b8 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-verb-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b9 down
+key w3 down
+wait 700
+key w3 up
+key b9 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-verb-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b9 down
+key w15 down
+wait 700
+key w15 up
+key b9 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-gate-a.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b10 down
+key w3 down
+wait 700
+key w3 up
+key b10 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop
+wait 2500
+wav long-gate-b.wav
+midi 97 30 64
+wait 500
+press FX
+wait 200
+key b10 down
+key w15 down
+wait 700
+key w15 up
+key b10 up
+release FX
+wait 500
+midi 87 30 00
+wait 300
+wavstop

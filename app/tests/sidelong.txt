@@ -1,0 +1,141 @@
+# Sidechain: a kick that rings from beat to beat still lets go; then a source and its target on the same core; then an
+# arpeggiated source
+# Sidechain: the kick (1) pushes the pad (6). The kick's volume is 0, so the recordings hold the pad alone
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w4
+wait 30
+tapkey w12
+wait 30
+tap GLO
+wait 60
+turn K1 -127
+wait 60
+expect level1 0
+press GLO
+tapkey b5
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w0
+wait 30
+tapkey w8
+wait 30
+turn PRESET 1
+wait 30
+tap EDIT
+wait 40
+turn K1 -6
+wait 30
+turn K2 127
+wait 30
+turn K3 127
+wait 30
+turn K4 21
+wait 30
+tap SEQ
+wait 30
+press GLO
+tapkey b5
+release GLO
+wait 1000
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+expect fxpage 3
+turn K2 127
+wait 30
+wav long-off.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K1 1
+wait 1000
+wav long-on.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+# track 2, silent, struck by hand: the same core as track 6
+press GLO
+tapkey b1
+release GLO
+wait 30
+tap GLO
+wait 60
+turn K2 -127
+wait 60
+expect level2 0
+press GLO
+tapkey b5
+release GLO
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+expect fxpage 3
+turn K1 1
+wait 30
+expect side0 2
+expect duck6 127
+midi 95 60 64
+wait 600
+expect sidecut 0
+wav even.wav
+wait 100
+midi 91 60 64
+wait 500
+wavstop
+midi 81 60 00
+midi 85 60 00
+wait 2000
+expect sidecut 0
+# the same source from its arpeggiator: every note of it pushes
+press GLO
+tapkey b1
+release GLO
+wait 30
+tap ARP
+wait 40
+turn K2 1
+wait 40
+midi 91 60 64
+wait 700
+wav arp.wav
+midi 95 60 64
+wait 600
+midi 81 60 00
+midi 85 60 00
+wavstop

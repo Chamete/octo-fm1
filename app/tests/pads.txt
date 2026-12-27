@@ -1,0 +1,520 @@
+# Black keys alone pick a track and play it; with GLO they pick it in silence; with SEL they mute.
+wait 900
+expect unsaved 0
+# the first sound of a synth lasts as long as the key, from 1 to 5
+key b4 down 90
+wait 200
+expect track 5
+expect voices 1
+shot pad.png
+key b4 up
+wait 2500
+expect voices 0
+expect unsaved 0
+# the same track again sounds again
+key b4 down 90
+wait 200
+expect voices 1
+key b4 up
+wait 2500
+expect voices 0
+# GLO: black or white, not a sound
+press GLO
+wait 30
+key b5 down 90
+wait 60
+expect track 6
+expect voices 0
+expect mute6 0
+key b5 up
+key w4 down 90
+wait 60
+expect track 5
+expect voices 0
+expect mute5 0
+shot sel.png
+key w4 up
+wait 30
+release GLO
+wait 60
+expect voices 0
+expect unsaved 0
+# SEL: mutes, shows the names meanwhile, at once; from the steps
+expect screen 0
+press SEL
+wait 60
+expect screen 0
+key b2 down 90
+wait 60
+expect mute3 1
+expect names 1
+expect voices 0
+shot mute.png
+key b2 up
+wait 60
+tapkey w3
+wait 60
+expect mute4 1
+release SEL
+wait 60
+expect screen 0
+expect track 5
+expect unsaved 1
+# the same keys again: they sound; from the clips
+tap HOME
+wait 60
+expect screen 6
+press SEL
+wait 60
+tapkey b2
+tapkey b3
+wait 60
+expect mute3 0
+expect mute4 0
+expect clip 1
+release SEL
+wait 60
+expect screen 6
+# on the clips a black key plays its track too
+key b5 down 90
+wait 100
+expect track 6
+expect mute6 0
+expect voices 1
+key b5 up
+wait 2500
+expect voices 0
+# from the notes: no note, only the mute
+tap SEQ
+wait 30
+tap SEQ
+wait 30
+expect steps 0
+press SEL
+wait 60
+key b1 down 90
+wait 60
+expect mute2 1
+expect voices 0
+key b1 up
+wait 30
+tapkey b1
+wait 30
+expect mute2 0
+release SEL
+wait 60
+expect screen 0
+tap SEQ
+wait 30
+expect steps 1
+# a tap of GLO still goes round its screens
+tap GLO
+wait 60
+expect screen 2
+tap GLO
+wait 60
+expect screen 3
+# muting from TEMPO comes back to TEMPO
+press SEL
+wait 60
+tapkey b0
+tapkey b0
+wait 60
+release SEL
+wait 60
+expect screen 3
+expect mute1 0
+tap GLO
+wait 60
+expect screen 2
+# picking from TEMPO shows the mixer, and comes back to TEMPO
+tap GLO
+wait 60
+expect screen 3
+press GLO
+wait 60
+tapkey b2
+wait 60
+expect screen 2
+expect track 3
+expect mute3 0
+release GLO
+wait 60
+expect screen 3
+press GLO
+tapkey b5
+wait 30
+release GLO
+wait 60
+tap GLO
+wait 60
+expect screen 2
+# held long and let go with nothing done: stays
+press GLO
+wait 800
+release GLO
+wait 60
+expect screen 2
+# another button meanwhile wins
+press GLO
+wait 60
+tap EDIT
+wait 60
+release GLO
+wait 60
+expect screen 1
+# REC and PLAY: a hit is written; with GLO nothing is. Track 8 is 16 empty steps
+press GLO
+tapkey b6
+release GLO
+wait 30
+tap SEQ
+wait 30
+tap REC
+tap PLAY
+wait 700
+press GLO
+tapkey b7
+release GLO
+wait 300
+expect track 8
+expect trigs8 0
+tapkey b7
+wait 300
+expect trigs8 1
+tap PLAY
+tap REC
+wait 2500
+expect voices 0
+# a track with its arpeggiator on: the shortest tap is heard at once, stopped and playing
+tap ARP
+wait 30
+tap ARP
+wait 30
+expect arp1 1
+tap SEQ
+wait 30
+press GLO
+tapkey b4
+release GLO
+wait 30
+tap ARP
+wait 30
+tap ARP
+wait 30
+tap SEQ
+wait 60
+expect screen 0
+expect steps 1
+key b4 down 100
+wait 30
+expect voices 1
+key b4 up
+wait 2500
+expect voices 0
+# a key let go after its track has changed still ends its note
+key b4 down 100
+wait 60
+key b5 down 100
+wait 60
+expect track 6
+expect voices 2
+key b4 up
+key b5 up
+wait 2500
+expect voices 0
+# and between two notes of a slow arpeggio, with the music going
+reboot
+wait 900
+press GLO
+tapkey b4
+release GLO
+wait 30
+tap ARP
+wait 30
+tap ARP
+wait 30
+turn K1 -20
+wait 1000
+shot arp-slow.png
+tap SEQ
+wait 30
+tap PLAY
+wait 90
+expect voices 0
+key b4 down 100
+wait 40
+expect voices 1
+key b4 up
+wait 100
+tap PLAY
+wait 2500
+expect voices 0
+# SEL held, PLAY pressed, and then the mutes: they still mute, and nothing else changes
+reboot
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 60
+expect track 1
+expect trigs1 0
+press SEL
+wait 60
+tap PLAY
+wait 200
+expect playing 1
+tapkey w3
+wait 40
+tapkey b2
+wait 40
+expect mute4 1
+expect mute3 1
+expect trigs1 0
+expect track 1
+expect screen 0
+tap PLAY
+wait 60
+release SEL
+wait 60
+expect screen 0
+expect playing 0
+# the same after another button: back to that one's screen
+press SEL
+wait 60
+tap EDIT
+wait 60
+expect screen 1
+tapkey b2
+wait 60
+expect mute3 0
+expect track 1
+release SEL
+wait 60
+expect screen 1
+# from SONG, PLAY with GLO held still plays the song
+tap HOME
+wait 40
+tap HOME
+wait 40
+tapkey w0
+wait 40
+expect parts 1
+press GLO
+wait 60
+tap PLAY
+wait 200
+expect song 1
+tap PLAY
+wait 60
+release GLO
+wait 60
+expect screen 7
+# SEL and the highest black key: every track sounds again, and only that; with none muted, nothing to save
+tap SEQ
+wait 60
+press SEL
+tapkey b10
+wait 30
+tapkey w0
+tapkey b2
+tapkey w7
+wait 30
+expect mute1 1
+expect mute3 1
+expect mute8 1
+expect names 1
+shot all-before.png
+tapkey b10
+wait 30
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+expect names 1
+shot all-after.png
+# SWAP, from tracks 1 and 3 muted, there and back
+tapkey w0
+tapkey w2
+tapkey b8
+wait 30
+expect mute1 0
+expect mute2 1
+expect mute3 0
+expect mute4 1
+expect mute5 1
+expect mute6 1
+expect mute7 1
+expect mute8 1
+tapkey b8
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+# SOLO of a muted track, and back to those mutes
+turn SELECT -8
+wait 30
+expect track 1
+tapkey b9
+wait 30
+expect mute1 0
+expect mute2 1
+expect mute3 1
+expect mute4 1
+expect mute5 1
+expect mute6 1
+expect mute7 1
+expect mute8 1
+shot solo.png
+tapkey b9
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+# alone, then another track chosen: that one alone; and back to the first mutes
+tapkey b9
+turn SELECT 1
+wait 30
+expect track 2
+tapkey b9
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 1
+expect mute5 1
+expect mute6 1
+expect mute7 1
+expect mute8 1
+tapkey b9
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+# a mute touched while alone: the next SOLO starts again from there
+tapkey b9
+tapkey w4
+wait 30
+tapkey b9
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 1
+expect mute5 1
+expect mute6 1
+expect mute7 1
+expect mute8 1
+tapkey b9
+wait 30
+expect mute1 1
+expect mute2 0
+expect mute3 1
+expect mute4 1
+expect mute5 0
+expect mute6 1
+expect mute7 1
+expect mute8 1
+# alone, ALL, and SOLO again: goes back to all of them
+tapkey b10
+wait 30
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+tapkey b9
+tapkey b9
+wait 30
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+# SWAP with all sounding is silence, and back
+tapkey b8
+wait 30
+expect mute1 1
+expect mute2 1
+expect mute3 1
+expect mute4 1
+expect mute5 1
+expect mute6 1
+expect mute7 1
+expect mute8 1
+tapkey b8
+wait 30
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+release SEL
+wait 60
+expect names 0
+expect screen 0
+# in another clip, SOLO does not bring back the first one's mutes; without SEL the three keys do nothing on the steps
+press SEL
+tapkey w0
+tapkey b9
+release SEL
+wait 30
+tap HOME
+wait 40
+tapkey w9
+wait 200
+expect clip 10
+press SEL
+tapkey b10
+tapkey b9
+tapkey b9
+release SEL
+wait 40
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0
+tapkey b8
+tapkey b9
+tapkey b10
+wait 40
+expect mute1 0
+expect mute2 0
+expect mute3 0
+expect mute4 0
+expect mute5 0
+expect mute6 0
+expect mute7 0
+expect mute8 0

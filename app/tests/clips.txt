@@ -1,0 +1,412 @@
+# Sixteen clips: launched on the bar, a free one starts with the sounds of now, copied, cleared, saved.
+wait 900
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+turn K1 9
+wait 40
+shot 0-steps.png
+tap HOME
+wait 60
+expect screen 6
+expect clip 1
+expect full1 1
+expect full2 0
+shot 1-clips.png
+# stopped: at once
+tapkey w1
+wait 40
+expect clip 2
+expect full2 0
+expect trig1.1 0
+expect unsavedbits 1
+shot 2-blank.png
+# only looked at: still free
+tapkey w0
+wait 40
+expect clip 1
+expect full2 0
+tapkey w1
+wait 40
+tap SEQ
+wait 40
+tapkey w2
+wait 20
+tapkey w6
+wait 20
+expect full2 1
+expect trig1.3 1
+expect unsavedbits 3
+tap HOME
+wait 40
+# playing: at the bar
+tapkey w0
+wait 40
+expect clip 1
+tap PLAY
+wait 500
+tapkey w1
+wait 100
+expect clip 1
+expect next 2
+shot 3-next.png
+wait 1000
+expect clip 1
+expect next 2
+wait 500
+expect clip 2
+expect next 0
+expect step <4
+# changed one's mind: the one playing pressed again
+tapkey w0
+wait 40
+expect next 1
+tapkey w1
+wait 40
+expect next 0
+wait 2200
+expect clip 2
+# held: copied to a free place, never over another
+key w0 down
+wait 300
+expect clip 2
+wait 300
+shot 4-held.png
+tapkey w4
+wait 40
+expect full5 1
+expect unsavedbits 19
+expect clip 2
+shot 5-copied.png
+tapkey w1
+wait 40
+shot 6-in-use.png
+key w0 up
+wait 40
+expect next 0
+expect trig1.3 1
+expect trig1.1 0
+wait 1000
+tapkey w4
+wait 2300
+expect clip 5
+expect trig1.1 1
+expect trig1.5 1
+expect trig1.3 0
+tap PLAY
+wait 100
+# the copy is its own
+tap SEQ
+wait 40
+tapkey w0
+wait 40
+expect trig1.1 0
+tap HOME
+wait 40
+tapkey w0
+wait 40
+expect clip 1
+expect trig1.1 1
+# mutes from here
+press SEL
+tapkey b2
+release SEL
+wait 40
+expect mute3 1
+press SEL
+tapkey b2
+release SEL
+wait 1000
+expect mute3 0
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 60
+shot 7-saved.png
+expect unsavedbits 0
+reboot
+wait 900
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+expect clip 1
+expect full1 1
+expect full2 1
+expect full3 0
+expect full5 1
+expect trig1.1 1
+expect unsaved 0
+tap HOME
+wait 40
+tapkey w1
+wait 40
+expect trig1.3 1
+expect trig1.7 1
+tapkey w4
+wait 40
+expect trig1.1 0
+expect trig1.5 1
+# K4 clears a held one: a little is not enough
+key w1 down
+wait 600
+turn K4 10 10
+wait 200
+expect full2 1
+shot 8-clearing.png
+turn K4 -10 10
+wait 100
+turn K4 23 10
+wait 300
+expect full2 1
+turn K4 1
+wait 40
+expect full2 0
+expect unsavedbits 2
+shot 9-cleared.png
+key w1 up
+wait 40
+expect clip 5
+tap SAVE
+wait 60
+reboot
+wait 900
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+expect full2 0
+expect full1 1
+expect full5 1
+# a save that fails says so, and stays asked for
+tapkey w1
+wait 40
+flash_fail 1
+tap SAVE
+wait 60
+shot 10-failed.png
+expect unsaved 1
+flash_fail 0
+tap SAVE
+wait 60
+expect unsaved 0
+# all sixteen, each with its own step, saved together
+tap HOME
+wait 40
+tapkey w1
+wait 30
+tap SEQ
+wait 30
+tapkey w1
+wait 30
+tap HOME
+wait 30
+tapkey w2
+wait 30
+tap SEQ
+wait 30
+tapkey w2
+wait 30
+tap HOME
+wait 30
+tapkey w3
+wait 30
+tap SEQ
+wait 30
+tapkey w3
+wait 30
+tap HOME
+wait 30
+tapkey w5
+wait 30
+tap SEQ
+wait 30
+tapkey w5
+wait 30
+tap HOME
+wait 30
+tapkey w6
+wait 30
+tap SEQ
+wait 30
+tapkey w6
+wait 30
+tap HOME
+wait 30
+tapkey w7
+wait 30
+tap SEQ
+wait 30
+tapkey w7
+wait 30
+tap HOME
+wait 30
+tapkey w8
+wait 30
+tap SEQ
+wait 30
+tapkey w8
+wait 30
+tap HOME
+wait 30
+tapkey w9
+wait 30
+tap SEQ
+wait 30
+tapkey w9
+wait 30
+tap HOME
+wait 30
+tapkey w10
+wait 30
+tap SEQ
+wait 30
+tapkey w10
+wait 30
+tap HOME
+wait 30
+tapkey w11
+wait 30
+tap SEQ
+wait 30
+tapkey w11
+wait 30
+tap HOME
+wait 30
+tapkey w12
+wait 30
+tap SEQ
+wait 30
+tapkey w12
+wait 30
+tap HOME
+wait 30
+tapkey w13
+wait 30
+tap SEQ
+wait 30
+tapkey w13
+wait 30
+tap HOME
+wait 30
+tapkey w14
+wait 30
+tap SEQ
+wait 30
+tapkey w14
+wait 30
+tap HOME
+wait 30
+tapkey w15
+wait 30
+tap SEQ
+wait 30
+tapkey w15
+wait 30
+tap HOME
+wait 30
+tap SAVE
+wait 200
+expect unsavedbits 0
+shot 11-all.png
+reboot
+wait 900
+tap EDIT
+wait 20
+tap SEQ
+wait 20
+tap HOME
+wait 1000
+shot 12-full.png
+tapkey w1
+wait 30
+expect clip 2
+expect trig1.2 1
+expect trig1.5 0
+tapkey w2
+wait 30
+expect clip 3
+expect trig1.3 1
+expect trig1.6 0
+tapkey w3
+wait 30
+expect clip 4
+expect trig1.4 1
+expect trig1.7 0
+tapkey w5
+wait 30
+expect clip 6
+expect trig1.6 1
+expect trig1.9 0
+tapkey w6
+wait 30
+expect clip 7
+expect trig1.7 1
+expect trig1.10 0
+tapkey w7
+wait 30
+expect clip 8
+expect trig1.8 1
+expect trig1.11 0
+tapkey w8
+wait 30
+expect clip 9
+expect trig1.9 1
+expect trig1.12 0
+tapkey w9
+wait 30
+expect clip 10
+expect trig1.10 1
+expect trig1.13 0
+tapkey w10
+wait 30
+expect clip 11
+expect trig1.11 1
+expect trig1.14 0
+tapkey w11
+wait 30
+expect clip 12
+expect trig1.12 1
+expect trig1.15 0
+tapkey w12
+wait 30
+expect clip 13
+expect trig1.13 1
+expect trig1.16 0
+tapkey w13
+wait 30
+expect clip 14
+expect trig1.14 1
+expect trig1.1 0
+tapkey w14
+wait 30
+expect clip 15
+expect trig1.15 1
+expect trig1.2 0
+tapkey w15
+wait 30
+expect clip 16
+expect trig1.16 1
+expect trig1.3 0
+# another tempo, a hurried launch each bar, nothing gets stuck
+tap PLAY
+tapkey w0
+wait 2050
+expect clip 1
+tapkey w4
+wait 2050
+expect clip 5
+tapkey w9
+wait 2050
+expect clip 10
+tapkey w15
+wait 2050
+expect clip 16
+tap PLAY
+wait 60

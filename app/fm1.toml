@@ -1,0 +1,23 @@
+# OCTO's build settings (tools/build.py)
+name = "OCTO"
+id_prefix = "FM-1_54"          # package identity: dev builds FM-1_5400, releases FM-1_54XXYYZZ
+usb_manufacturer = "OCTO"
+usb_product = "OCTO FM-1"
+o2 = ["audio.c"]             # the sound, built for speed
+words = "words.tsv"
+font_trim = false              # fonts.h uses the untrimmed glyph format
+cpu2 = true                    # half the tracks on the second core
+cpu2_fallback = true           # and all of them on the first if the second fails
+xdata2 = true                  # the store's sectors read in place (link.c); writes to them stay refused
+midi_stamp = true             # MIDI in with the time it landed: SYNC (sync.c)
+mirror = true                  # the screen and the panel seen from the computer, on request (tests/watch.py)
+# firmware.json, for firmware hubs (base/docs/FIRMWARE-JSON.md)
+author = "Chamete"
+licence = "MPL-2.0"
+tagline = "An eight-track groovebox and synthesizer"
+description = "OCTO is an eight-track groovebox for the FM-1, with drums and synths in one: eleven engines, up to 64 steps a track with sound changes on single steps, an LFO, an envelope and an arpeggiator per track, effects per track and for the mix, sidechain, eleven live effects that can be recorded, 16 clips, a song mode and named projects."
+tags = ["groovebox", "drum-machine", "synth", "sequencer"]
+install = "https://github.com/Chamete/octo-fm1/releases"
+repo = "https://github.com/Chamete/octo-fm1"
+screenshot = "docs/img/steps.png"
+credits = "Built on fm1-base by Charles Vestal and felucca-bsp by Leo Kuroshita (Hügelton Instruments)."

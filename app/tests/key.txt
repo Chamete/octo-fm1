@@ -1,0 +1,130 @@
+# The compressor does not follow a track's LFO: the others stay where they are. Kick on the beats, LFO square at 1/2.
+wait 900
+master 4096
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w0
+wait 20
+tapkey w4
+wait 20
+tapkey w8
+wait 20
+tapkey w12
+wait 20
+press GLO
+tapkey b2
+release GLO
+wait 30
+tapkey w2
+wait 20
+tapkey w6
+wait 20
+tapkey w10
+wait 20
+tapkey w14
+wait 20
+press GLO
+tapkey b5
+release GLO
+wait 30
+tapkey w1
+wait 20
+tapkey w5
+wait 20
+tapkey w9
+wait 20
+tapkey w13
+wait 20
+press GLO
+tapkey b0
+release GLO
+wait 40
+tap LFO
+wait 40
+turn K2 3 5
+wait 60
+turn K1 -1 5
+wait 60
+turn K4 -20 5
+wait 140
+turn K4 1 5
+wait 60
+expect lfo3 13
+wait 1500
+wav c0-off.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30
+turn K3 63 2
+wait 200
+expect lfo2 63
+wait 1500
+wav c0-vol.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30
+turn K4 2 5
+wait 60
+expect lfo3 8
+wait 1500
+wav c0-filter.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30
+turn K3 -63 2
+wait 200
+expect lfo2 0
+tap EDIT
+wait 40
+tap FX
+wait 40
+tap FX
+wait 40
+tap FX
+wait 40
+turn K3 127 2
+wait 300
+expect mix2 127
+tap LFO
+wait 40
+wait 1500
+wav c127-off.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30
+turn K3 63 2
+wait 200
+expect lfo2 63
+wait 1500
+wav c127-filter.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30
+turn K4 -2 5
+wait 60
+expect lfo3 13
+wait 1500
+wav c127-vol.wav
+tap PLAY
+wait 2100
+tap PLAY
+wait 900
+wavstop
+wait 30

@@ -1,0 +1,118 @@
+# SETTINGS written over and over: one sector filled, the other after it, and round again; the newest is the one read
+wait 900
+press GLO
+wait 1000
+release GLO
+wait 40
+tap GLO
+wait 40
+turn K2 1
+wait 1300
+expect setseq 1
+turn K2 -1
+wait 1300
+expect setseq 2
+turn K2 1
+wait 1300
+expect setseq 3
+turn K2 -1
+wait 1300
+expect setseq 4
+turn K2 1
+wait 1300
+expect setseq 5
+turn K2 -1
+wait 1300
+expect setseq 6
+turn K2 1
+wait 1300
+expect setseq 7
+turn K2 -1
+wait 1300
+expect setseq 8
+turn K2 1
+wait 1300
+expect setseq 9
+turn K2 -1
+wait 1300
+expect setseq 10
+turn K2 1
+wait 1300
+expect setseq 11
+turn K2 -1
+wait 1300
+expect setseq 12
+turn K2 1
+wait 1300
+expect setseq 13
+turn K2 -1
+wait 1300
+expect setseq 14
+turn K2 1
+wait 1300
+expect setseq 15
+turn K2 -1
+wait 1300
+expect setseq 16
+turn K2 1
+wait 1300
+expect setseq 17
+turn K2 -1
+wait 1300
+expect setseq 18
+turn K2 1
+wait 1300
+expect setseq 19
+turn K2 -1
+wait 1300
+expect setseq 20
+turn K2 1
+wait 1300
+expect setseq 21
+turn K2 -1
+wait 1300
+expect setseq 22
+turn K2 1
+wait 1300
+expect setseq 23
+turn K2 -1
+wait 1300
+expect setseq 24
+turn K2 1
+wait 1300
+expect setseq 25
+turn K2 -1
+wait 1300
+expect setseq 26
+turn K2 1
+wait 1300
+expect setseq 27
+turn K2 -1
+wait 1300
+expect setseq 28
+turn K2 1
+wait 1300
+expect setseq 29
+turn K2 -1
+wait 1300
+expect setseq 30
+turn K2 1
+wait 1300
+expect setseq 31
+turn K2 -1
+wait 1300
+expect setseq 32
+turn K2 1
+wait 1300
+expect setseq 33
+turn K2 -1
+wait 1300
+expect setseq 34
+turn K2 1
+wait 1300
+expect setseq 35
+expect set5 81
+reboot
+wait 900
+expect set5 81
+expect setseq 35

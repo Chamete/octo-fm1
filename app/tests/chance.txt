@@ -1,0 +1,145 @@
+# CHANCE: with a step held, the ALGORITHM knob says how often it sounds
+wait 900
+tapkey w0
+wait 30
+tapkey w4
+wait 30
+expect chance1.5 100
+key w4 down
+wait 600
+expect steppage 1
+shot 1-always.png
+turn ALGO 1
+wait 30
+expect chance1.5 100
+turn ALGO -1
+wait 30
+expect chance1.5 90
+shot 2-knob.png
+turn ALGO -1
+wait 30
+turn ALGO -1
+wait 30
+turn ALGO -1
+wait 30
+expect chance1.5 50
+expect engine 0
+wait 1000
+shot 3-half.png
+# the style and the time leave it as it is
+turn K3 -1
+wait 30
+expect accent1.5 1
+expect chance1.5 50
+turn K3 1
+wait 30
+key w4 up
+wait 60
+expect trig1.5 1
+expect chance1.5 50
+# all eight, side by side; the notch of a lock on one
+key w8 down
+wait 30
+turn ALGO -1
+wait 30
+key w8 up
+key w9 down
+wait 30
+turn ALGO -1
+wait 30
+turn ALGO -1
+wait 30
+key w9 up
+key w10 down
+wait 30
+turn ALGO -1
+wait 30
+turn ALGO -1
+wait 30
+turn ALGO -1
+wait 30
+key w10 up
+key w12 down
+wait 30
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+key w12 up
+key w13 down
+wait 30
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+turn ALGO -1
+wait 20
+tap EDIT
+wait 30
+turn K1 9
+wait 30
+key w13 up
+tap SEQ
+wait 30
+tap SEQ
+wait 30
+tap SEQ
+wait 1000
+expect steps 1
+expect chance1.13 25
+expect chance1.14 10
+shot 4-steps.png
+# not held: the engine, as ever
+turn ALGO 1
+wait 30
+expect engine 1
+turn ALGO -1
+wait 30
+expect engine 0
+# a step taken away and set again begins at always
+tapkey w13
+wait 30
+expect trig1.14 0
+tapkey w13
+wait 30
+expect chance1.14 100
+# a tie has no note to throw for
+key w13 down
+wait 30
+turn K4 1
+wait 30
+turn ALGO -1
+wait 30
+expect chance1.14 100
+key w13 up
+wait 1000
+# saved and read again
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 200
+reboot
+wait 900
+expect chance1.5 50
+expect chance1.13 25
+expect chance1.1 100
+expect unsaved 0

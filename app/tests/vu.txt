@@ -1,0 +1,214 @@
+# The mixer's live levels: they rise with the sound, stay at rest without it, follow the fader and the mute
+wait 900
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+tapkey w14
+press GLO
+tapkey b1
+release GLO
+tapkey w4
+tapkey w12
+press GLO
+tapkey b2
+release GLO
+tapkey w0
+tapkey w2
+tapkey w4
+tapkey w6
+tapkey w8
+tapkey w10
+tapkey w12
+press GLO
+tapkey b3
+release GLO
+tapkey w7
+tapkey w15
+press GLO
+tapkey b4
+release GLO
+key w0 down
+wait 30
+key w0 up
+wait 30
+key w3 down
+wait 30
+key w3 up
+wait 30
+key w6 down
+wait 30
+spin SELECT 3
+wait 30
+key w6 up
+wait 30
+key w10 down
+wait 30
+spin SELECT -5
+wait 30
+turn K3 1
+wait 30
+key w10 up
+wait 30
+key w13 down
+wait 30
+spin SELECT 2
+wait 30
+key w13 up
+wait 30
+press GLO
+tapkey b5
+release GLO
+key w2 down
+wait 30
+spin SELECT 12
+wait 30
+key w2 up
+wait 30
+key w5 down
+wait 30
+spin SELECT 12
+wait 30
+key w5 up
+wait 30
+key w9 down
+wait 30
+spin SELECT -9
+wait 30
+key w9 up
+wait 30
+key w11 down
+wait 30
+spin SELECT -3
+wait 30
+key w11 up
+wait 30
+press GLO
+tapkey b6
+release GLO
+key w0 down
+wait 30
+spin SELECT 12
+wait 30
+key w0 up
+wait 30
+key w3 down
+wait 30
+spin SELECT 3
+wait 30
+key w3 up
+wait 30
+key w6 down
+wait 30
+spin SELECT 4
+wait 30
+key w6 up
+wait 30
+key w8 down
+wait 30
+spin SELECT -4
+wait 30
+key w8 up
+wait 30
+key w11 down
+wait 30
+spin SELECT -3
+wait 30
+key w11 up
+wait 30
+key w14 down
+wait 30
+spin SELECT -2
+wait 30
+key w14 up
+wait 30
+press GLO
+tapkey b7
+release GLO
+key w0 down
+wait 30
+key w0 up
+wait 30
+key w8 down
+wait 30
+spin SELECT 3
+wait 30
+key w8 up
+wait 30
+press GLO
+tapkey b7
+release GLO
+turn K1 -20
+master 4096
+tap SEQ
+wait 1500
+tap GLO
+wait 200
+expect screen 2
+expect vu1 0
+expect vu5 0
+shot 1-rest.png
+tap PLAY
+wait 60
+shot 2-a.png
+wait 190
+shot 2-b.png
+wait 500
+shot 2-c.png
+wait 1100
+shot 2-d.png
+expect vu5 >20
+expect vu5 <131
+# a mute empties its bar at once; the fader down lowers it
+press SEL
+tapkey b4
+release SEL
+wait 80
+expect vu5 0
+shot 3-mute.png
+press SEL
+tapkey b4
+release SEL
+wait 900
+# stopped: all of them fall to nothing
+tap PLAY
+wait 6000
+expect vu1 0
+expect vu3 0
+expect vu5 0
+expect vu7 0
+shot 4-end.png
+# TRACKS: each its colour
+press GLO
+wait 1000
+release GLO
+wait 40
+turn K1 -9
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+turn K1 1
+wait 30
+expect set0 8
+tap SEQ
+wait 40
+tap GLO
+wait 40
+tap PLAY
+wait 1850
+shot 5-tracks.png
+tap PLAY

@@ -1,0 +1,322 @@
+# Sidechain: the kick (1) pushes the pad (6). The kick's volume is 0, so the recordings hold the pad alone
+wait 900
+press GLO
+tapkey b0
+release GLO
+wait 30
+tapkey w4
+wait 30
+tapkey w12
+wait 30
+tap GLO
+wait 60
+turn K1 -127
+wait 60
+expect level1 0
+press GLO
+tapkey b5
+release GLO
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+turn ALGO 1
+wait 30
+expect engine 10
+wait 1000
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+expect fxpage 3
+shot off.png
+expect side0 0
+expect side1 15
+expect side2 8
+expect side3 19
+expect side4 64
+# an amount without a source: nothing moves
+turn K2 64
+wait 30
+expect duck6 64
+wav nosource.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K1 1
+wait 60
+shot source-turned.png
+expect side0 1
+wait 1000
+shot half.png
+wav half.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K2 127
+wait 30
+expect duck6 127
+wav full.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+tap FX
+wait 30
+expect fxpage 4
+wait 1000
+shot how.png
+tap PLAY
+wait 540
+shot how-moving.png
+wait 400
+tap PLAY
+wait 2500
+turn K1 -15
+wait 1000
+expect side1 30
+wav thr.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K1 15
+wait 30
+turn K2 -7
+wait 1000
+expect side2 1
+wav ratio.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K2 7
+wait 30
+turn K3 90
+wait 1000
+expect side3 109
+wav atk.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K3 -90
+wait 30
+turn K3 -40
+wait 1000
+expect side3 0
+wav fast.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K3 19
+wait 30
+turn K4 127
+wait 1000
+expect side4 127
+wav long.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+turn K4 -127
+wait 30
+expect side1 15
+expect side2 8
+expect side3 19
+expect side4 0
+wait 1000
+wav short.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+expect fxpage 3
+# another track, with no amount: untouched
+wav other.wav
+tap PLAY
+wait 100
+midi 94 60 64
+wait 1900
+tap PLAY
+midi 84 60 00
+wavstop
+wait 2500
+turn K1 -1
+wait 30
+expect side0 0
+wav otheroff.wav
+tap PLAY
+wait 100
+midi 94 60 64
+wait 1900
+tap PLAY
+midi 84 60 00
+wavstop
+wait 2500
+turn K1 1
+wait 30
+# a muted source does not push
+press SEL
+wait 30
+tapkey b0
+wait 30
+release SEL
+wait 60
+wav muted.wav
+tap PLAY
+wait 100
+midi 95 60 64
+wait 1900
+tap PLAY
+midi 85 60 00
+wavstop
+wait 2500
+press SEL
+wait 30
+tapkey b0
+wait 30
+release SEL
+wait 60
+expect fxpage 3
+# the source has no amount of its own
+press GLO
+tapkey b0
+release GLO
+wait 30
+turn K2 20
+wait 60
+expect duck1 0
+shot is-source.png
+wait 1000
+shot on-source.png
+# a hit on the source's key pushes as well, with the music stopped
+midi 95 60 64
+wait 400
+wav hit.wav
+wait 200
+key b0 down 100
+wait 60
+key b0 up
+wait 600
+wavstop
+midi 85 60 00
+wait 2000
+# saved with values of its own
+tap FX
+wait 30
+turn K1 -3
+wait 30
+turn K2 -3
+wait 30
+turn K3 5
+wait 30
+expect side1 18
+expect side2 5
+expect side3 24
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+tap FX
+wait 30
+expect fxpage 3
+# they are effects: another clip and back, as saved; and saved for good
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 100
+expect unsaved 0
+turn K1 1
+wait 30
+tap FX
+wait 30
+turn K1 -5
+wait 30
+turn K2 -2
+wait 30
+turn K4 30
+wait 30
+expect side0 2
+expect side1 23
+expect side2 3
+expect side4 30
+expect unsaved 1
+tap HOME
+wait 30
+tapkey w1
+wait 60
+tapkey w0
+wait 60
+expect clip 1
+expect side0 1
+expect side1 18
+expect side2 5
+expect side3 24
+expect side4 0
+expect duck6 127
+expect unsaved 0
+reboot
+wait 900
+expect side0 1
+expect side1 18
+expect side2 5
+expect side3 24
+expect side4 0
+expect duck6 127
+expect duck5 0

@@ -1,0 +1,27 @@
+# The metronome: at 120 BPM every 500 ms, higher on the bar; REC: only while recording
+wait 900
+press GLO
+wait 1000
+release GLO
+wait 40
+tap GLO
+wait 40
+turn K1 1
+wait 30
+expect set4 1
+tap SEQ
+wait 900
+wav rec-off.wav
+tap PLAY
+wait 2300
+tap PLAY
+wait 300
+wavstop
+tap REC
+wait 900
+wav rec-on.wav
+tap PLAY
+wait 2300
+tap PLAY
+wait 300
+wavstop

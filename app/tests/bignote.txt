@@ -1,0 +1,47 @@
+# KEYS: the big note is the one that sounds
+wait 900
+press GLO
+tapkey b4
+release GLO
+tapkey w0
+tapkey w8
+key w8 down
+wait 700
+turn K1 5
+wait 100
+key w8 up
+wait 1500
+tap SEQ
+wait 100
+expect steps 0
+shot 1.png
+tap PLAY
+wait 300
+shot 2.png
+expect bignote 36
+expect keysound 7
+leds
+wait 1000
+expect bignote 41
+expect keysound 12
+leds
+shot 3.png
+wait 1000
+expect bignote 36
+tap PLAY
+wait 3000
+shot 4.png
+expect keysound -1
+# the arpeggiator: the held keys dim, the one that plays bright
+tap ARP
+tap ARP
+key w2 down
+key w4 down
+wait 440
+leds
+wait 60
+leds
+wait 65
+leds
+key w2 up
+key w4 up

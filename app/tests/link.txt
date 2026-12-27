@@ -1,0 +1,10 @@
+# The clip read by the computer: an answer for a page, none for a wrong one.
+wait 900
+sysex F0 7D 4F 43 01 03 00 F7
+wait 20
+sysex_out
+sysex F0 7D 4F 43 01 00 00 F7
+wait 20
+sysex F0 7D 4F 43 01 04 00 F7
+wait 20
+expect steps 1

@@ -1,0 +1,176 @@
+# The posters (LOOK), and the octopus when nothing is touched
+wait 900
+press GLO
+tapkey b0
+release GLO
+tapkey w0
+tapkey w4
+tapkey w8
+tapkey w12
+press GLO
+tapkey b1
+release GLO
+tapkey w4
+tapkey w12
+press GLO
+tapkey b3
+release GLO
+tapkey w2
+tapkey w6
+tapkey w10
+press GLO
+tapkey b0
+release GLO
+turn SELECT 1
+wait 1200
+expect poster 0
+expect set0 8
+expect set3 0
+shot 00.png
+tap PLAY
+wait 700
+shot 01.png
+key w4 down
+wait 700
+shot 02.png
+tap EDIT
+turn K1 9
+wait 1300
+shot 03.png
+key w4 up
+tap SEQ
+tap SEQ
+wait 100
+shot 04.png
+tap SEQ
+turn SELECT -1
+wait 40
+tap EDIT
+wait 60
+shot 05.png
+turn K1 5
+wait 60
+shot 06.png
+wait 1200
+press GLO
+tapkey b3
+release GLO
+wait 60
+tap SEQ
+wait 60
+shot 07.png
+tap FX
+turn K1 -20
+wait 1200
+shot 08.png
+tap LFO
+turn K3 20
+wait 1200
+shot 09.png
+press GLO
+tapkey b4
+release GLO
+tap ENV
+wait 60
+shot 10.png
+press GLO
+tapkey b5
+release GLO
+tap ARP
+wait 60
+shot 11.png
+press FX
+wait 600
+release FX
+wait 40
+shot 12.png
+tapkey b5
+key w9 down
+wait 40
+shot 13.png
+key w9 up
+tap SEQ
+press SEL
+tapkey w5
+wait 300
+expect poster 0
+shot 14.png
+release SEL
+wait 40
+shot 15.png
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 60
+turn K4 -1
+wait 60
+shot 16.png
+tap GLO
+wait 40
+tap SEQ
+wait 60
+tap HOME
+wait 60
+expect poster 0
+shot 17.png
+tap SEQ
+wait 14000
+expect dance 0
+wait 2000
+expect dance 1
+shot 18.png
+wait 200
+shot 19.png
+leds
+tapkey w3
+wait 40
+expect dance 0
+expect screen 0
+expect trigs6 0
+expect playing 1
+shot 20.png
+# a turn wakes it and changes nothing; PLAY wakes it and stops
+wait 15500
+expect dance 1
+expect p0 2
+turn K1 5
+wait 40
+expect dance 0
+expect p0 2
+wait 15500
+expect dance 1
+tap PLAY
+wait 40
+expect dance 0
+expect playing 0
+# stopped it rests; LOOK on COLOR: every page on the track's colour, and the octopus too; on PLAIN dark, and never an octopus
+wait 16000
+expect dance 0
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 60
+expect set3 1
+tap SEQ
+wait 60
+expect poster 1
+tap PLAY
+wait 16000
+expect dance 1
+tap PLAY
+wait 60
+press GLO
+wait 1000
+release GLO
+turn K4 1
+wait 60
+expect set3 2
+tap SEQ
+wait 60
+expect poster 0
+shot 22.png
+tap PLAY
+wait 16000
+expect dance 0

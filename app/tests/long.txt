@@ -1,0 +1,321 @@
+# Up to 64 steps a track, swing. 120 BPM: a bar is 2 s.
+wait 900
+master 4096
+press GLO
+tapkey b4
+release GLO
+wait 40
+turn ALGO 5
+wait 60
+expect engine 10
+wait 900
+tapkey w0
+wait 40
+tapkey w1
+wait 40
+tapkey w2
+wait 40
+tapkey w3
+wait 40
+# one own value on step 2, to be copied along
+key w1 down
+wait 40
+tap EDIT
+wait 40
+turn K1 20 5
+wait 140
+key w1 up
+wait 40
+tap SEQ
+wait 40
+expect locks 1
+wav straight.wav
+tap PLAY
+wait 700
+tap PLAY
+wait 900
+wavstop
+wait 30
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+shot 1-tempo.png
+turn K2 30 5
+wait 190
+expect swing 75
+shot 2-swing.png
+tap SEQ
+wait 40
+wav swung.wav
+tap PLAY
+wait 700
+tap PLAY
+wait 900
+wavstop
+wait 30
+# a slide holds to the next note, late as that is; without swing's length it would end first
+key w0 down
+wait 40
+turn K3 2 5
+wait 60
+key w0 up
+wait 900
+wav slide.wav
+tap PLAY
+wait 700
+tap PLAY
+wait 900
+wavstop
+wait 30
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+turn K2 -30 5
+wait 190
+expect swing 50
+# longer: the new steps are the ones a bar before, their own values too
+turn K3 16 5
+wait 120
+expect len5 32
+expect len1 16
+expect trig5.17 1
+expect trig5.20 1
+expect trig5.21 0
+expect locks 2
+turn K3 16 5
+wait 120
+expect len5 48
+expect locks 3
+shot 3-steps.png
+# pages: OCT
+tap SEQ
+wait 40
+wait 900
+expect bar 1
+tap OCT+
+wait 40
+expect bar 2
+shot 4-bar.png
+wait 1000
+shot 5-page2.png
+tapkey w8
+wait 40
+expect trig5.25 1
+expect trig5.9 0
+tapkey w0
+wait 40
+expect trig5.17 0
+expect trig5.1 1
+tap OCT+
+wait 40
+tap OCT+
+wait 40
+expect bar 3
+tapkey w5
+wait 40
+expect trig5.38 1
+# held on page 3: its own note and sound
+key w5 down
+wait 600
+shot 6-held.png
+key w5 up
+wait 40
+expect trig5.38 1
+# another track has fewer: its last page
+press GLO
+tapkey b0
+release GLO
+wait 40
+expect bar 1
+press GLO
+tapkey b4
+release GLO
+wait 40
+expect bar 1
+# shorter, and long again: nothing was lost; an odd length plays
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+turn K3 -41 5
+wait 245
+expect len5 7
+tap SEQ
+wait 40
+wait 900
+shot 7-seven.png
+tapkey w9
+wait 40
+expect trig5.10 0
+tap PLAY
+wait 4300
+expect playing 1
+tap PLAY
+wait 100
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+turn K3 41 5
+wait 245
+expect len5 48
+expect trig5.25 1
+expect trig5.38 1
+expect trig5.17 0
+expect len5 48
+# ALL: whole bars for every track
+turn K4 1 5
+wait 45
+expect len1 64
+expect len5 64
+expect len8 64
+turn K4 -1 5
+wait 45
+expect len1 48
+expect len5 48
+turn K3 -90 5
+wait 490
+expect len5 1
+turn K3 90 5
+wait 490
+expect len5 64
+turn K4 -9 5
+wait 85
+expect len1 16
+expect len5 16
+turn K4 1 5
+wait 45
+expect len1 32
+expect len8 32
+# played through: the page sounding is marked, the page shown stays
+tap SEQ
+wait 40
+wait 900
+tap PLAY
+wait 2300
+expect bar 1
+shot 8-playing.png
+wait 2000
+tap PLAY
+wait 100
+# in the song one time of a clip is all its bars; every part begins at its first
+tap HOME
+wait 40
+tapkey w1
+wait 40
+tap SEQ
+wait 40
+press GLO
+tapkey b0
+release GLO
+wait 40
+tapkey w0
+wait 40
+tap HOME
+wait 40
+tap HOME
+wait 40
+tapkey w0
+wait 40
+tapkey w1
+wait 40
+tapkey w0
+wait 40
+tapkey w0
+wait 40
+expect parts 4
+wait 900
+shot 9-song.png
+turn K1 -5 5
+wait 65
+tap PLAY
+wait 1000
+expect clip 1
+expect songpart 1
+wait 2000
+expect songpart 1
+expect step 24
+wait 2000
+expect clip 2
+expect songpart 2
+expect step 8
+wait 2000
+expect songpart 2
+wait 2000
+expect clip 1
+expect songpart 3
+wait 2000
+expect songpart 3
+expect step 24
+# the same clip again, a part of its own: from its first step
+wait 2000
+expect songpart 4
+expect step 8
+wait 4000
+expect playing 0
+# a launched clip starts at its first step, at the bar
+tap HOME
+wait 40
+tapkey w0
+wait 40
+wait 100
+expect clip 1
+tap PLAY
+wait 2500
+tapkey w1
+wait 40
+wait 1800
+expect clip 2
+tapkey w0
+wait 40
+wait 1700
+wait 300
+expect clip 1
+tap PLAY
+wait 100
+# saved and back
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+turn K2 7 5
+wait 75
+expect swing 57
+tap SAVE
+wait 60
+expect projview 3
+tap SAVE
+wait 60
+reboot
+wait 900
+expect swing 57
+expect len1 32
+expect len5 32
+expect unsaved 0
+# as long as can be, playing
+tap EDIT
+wait 40
+tap GLO
+wait 40
+tap GLO
+wait 60
+turn K4 3 5
+wait 55
+expect len1 64
+tap PLAY
+wait 8500
+expect playing 1
+tap PLAY
+wait 40
