@@ -4,5 +4,6 @@
   "kinds": ["groove"],
   "image": "docs/img/steps.png",
   "color": "#FF9628",
-  "sounds": "none"
+  "sounds": "none",
+  "verify": "hub-4f1aea49"
 }
