@@ -4,6 +4,7 @@
   "kinds": ["groove"],
   "image": "docs/img/steps.png",
   "color": "#FF9628",
+  "play": "https://chamete.github.io/octo-fm1/emu/",
   "sounds": "none",
   "verify": "hub-4f1aea49"
 }
