@@ -4,3 +4,5 @@ __pycache__/
 .toolchain
 .venv
 build/
+app/web/words/
+/firmware.json

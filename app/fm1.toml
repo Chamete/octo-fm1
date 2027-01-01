@@ -11,6 +11,7 @@ cpu2_fallback = true           # and all of them on the first if the second fail
 xdata2 = true                  # the store's sectors read in place (link.c); writes to them stay refused
 midi_stamp = true             # MIDI in with the time it landed: SYNC (sync.c)
 mirror = true                  # the screen and the panel seen from the computer, on request (tests/watch.py)
+emu = ["data", "midi"]         # the browser version: projects kept in the browser, MIDI keyboards
 # firmware.json, for firmware hubs (base/docs/FIRMWARE-JSON.md)
 author = "Chamete"
 licence = "MPL-2.0"
